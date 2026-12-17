@@ -6,6 +6,15 @@ import {
   useQwikRouter,
 } from "@qwik.dev/router";
 
+// Self-hosted fonts (Fontsource), Latin and Latin Extended only: Gaegu has no Latin Extended.
+import "@fontsource/young-serif/latin-400.css";
+import "@fontsource/young-serif/latin-ext-400.css";
+import "@fontsource/gaegu/latin-400.css";
+import "@fontsource/gaegu/latin-700.css";
+import "@fontsource/dm-sans/latin-400.css";
+import "@fontsource/dm-sans/latin-ext-400.css";
+import "@fontsource/dm-sans/latin-500.css";
+import "@fontsource/dm-sans/latin-ext-500.css";
 import "./global.css";
 
 export default component$(() => {
@@ -21,13 +30,11 @@ export default component$(() => {
       <head>
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="theme-color" content="#e3dac8" />
+        <link rel="icon" href="/favicon.ico" sizes="32x32" />
         <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Gaegu:wght@400;700&family=Young+Serif&display=swap"
-        />
+        <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+        <link rel="manifest" href="/manifest.json" />
 
         <DocumentHeadTags />
 

@@ -30,8 +30,8 @@ npm run dev          # http://localhost:5173
 
 Before committing, run `npm run build.types && npm run lint`, or `npm run build` to do both and build too.
 
-There is no deployment adapter yet: run `npm run qwik add` to pick one. The fonts (Young Serif, Gaegu and
-DM Sans) load from Google Fonts at runtime.
+The fonts (Young Serif, Gaegu and DM Sans) are self-hosted from the Fontsource packages, imported in `src/root.tsx`:
+Latin and Latin Extended subsets only.
 
 ## How it works
 
@@ -60,6 +60,24 @@ Two things go wrong in Qwik v2 inside an `<svg>`, so the plate avoids them:
 - Give SVG elements a class as a string (`classes(...)`), not an array: arrays weren't updated after a
   client-side navigation.
 
+## Deploy
+
+It runs as a Cloudflare Worker, with Qwik's Cloudflare adapter (`adapters/cloudflare-workers/vite.config.ts` and
+`src/entry.cloudflare-pages.tsx`; the adapter's files keep the "pages" name, but it deploys to Workers). It needs a
+server, not a static host, because the cupboard is in the query string: the suggestions, the `?add=` redirect and
+each cupboard's share title are all worked out per request.
+
+```sh
+npm run build        # writes dist/: the Worker (_worker.js) and the static files
+npm run serve        # runs dist/ in the Workers runtime, on http://localhost:8787
+npm run deploy       # wrangler deploy: needs `npx wrangler login` first
+```
+
+`wrangler.jsonc` configures the Worker, named `what-goes-with-what`. Its static-files binding must be called
+`ASSETS`, because Qwik's middleware hands missing files to `env.ASSETS`. After changing `wrangler.jsonc`, run
+`npm run cf-typegen` to regenerate `worker-configuration.d.ts`. `public/_headers` gives the hashed `/build/` and
+`/assets/` files a year-long cache.
+
 ## Rebuild the data
 
 This needs `pdftotext` (from poppler: `brew install poppler`) and a copy of the US edition of the book.
@@ -72,3 +90,14 @@ python3 -I scripts/extract_pairings.py /tmp/book.txt src/data/pairings.json
 The script stops if the book's family lists or section order don't match what it expects. It keeps an
 "X & Y" line only when X is the current section's flavour or the next one, which throws out wrapped prose,
 and it merges a few aliases (fennel and tarragon into Anise, for example) and fixes one typo in the book.
+
+## Rebuild the icons
+
+The favicon, app icons and share image (`public/favicon.*`, `icon-*.png`, `apple-touch-icon.png`, `og.png`) are
+drawn by `scripts/make_icons.ts` from the family colours, the food drawings and the pairings. Rebuild them
+after changing any of those. It needs rsvg-convert (`brew install librsvg`) and Node 22.18 or later; the text
+uses the page's Fontsource fonts from `node_modules`.
+
+```sh
+node scripts/make_icons.ts
+```

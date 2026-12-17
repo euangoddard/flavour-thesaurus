@@ -46,3 +46,7 @@ lerna-debug.log*
 # The source book is copyrighted: never commit it or its extracted text
 *.pdf
 book.txt
+
+# Cloudflare
+functions/**/*.js
+.wrangler/

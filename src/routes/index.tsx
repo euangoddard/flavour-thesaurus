@@ -9,6 +9,7 @@ import { Food } from "~/components/food";
 import { Plate } from "~/components/plate";
 import { wash } from "~/lib/families";
 import { hrefFor, listOf, nameOf } from "~/lib/links";
+import { shareMeta, SITE } from "~/lib/share";
 import {
   FAMILIES,
   FLAVOURS,
@@ -28,7 +29,8 @@ export const onGet: RequestHandler = ({ url, redirect }) => {
   const found = lookup(add);
   if (found && !have.includes(found.id)) have.push(found.id);
   const to = new URL(hrefFor(have), url);
-  if (add.trim() && !found) to.searchParams.set("missing", add.trim().slice(0, 40));
+  if (add.trim() && !found)
+    to.searchParams.set("missing", add.trim().slice(0, 40));
   throw redirect(303, to.pathname + to.search);
 };
 
@@ -52,12 +54,15 @@ export default component$(() => {
   const some = cupboard.value.suggestions.filter((s) => !all.includes(s));
 
   const matches = useComputed$(() =>
-    Object.fromEntries(cupboard.value.suggestions.map((s) => [s.id, s.matches])),
+    Object.fromEntries(
+      cupboard.value.suggestions.map((s) => [s.id, s.matches]),
+    ),
   );
 
   const note = useComputed$(() => {
     const id = touched.value;
-    const words = (ids: string[]) => listOf(ids.map((h) => nameOf(h).toLowerCase()));
+    const words = (ids: string[]) =>
+      listOf(ids.map((h) => nameOf(h).toLowerCase()));
     if (!id) {
       return have.length
         ? "Touch a flavour to see what it goes with. Click it to put it in the cupboard."
@@ -65,7 +70,9 @@ export default component$(() => {
     }
     const name = nameOf(id);
     if (cupboard.value.have.includes(id)) {
-      const n = cupboard.value.suggestions.filter((x) => x.matches.includes(id)).length;
+      const n = cupboard.value.suggestions.filter((x) =>
+        x.matches.includes(id),
+      ).length;
       return `${name} is in the cupboard: ${n} of the flavours here go with it. Click to take it out.`;
     }
     const s = cupboard.value.suggestions.find((x) => x.id === id);
@@ -103,7 +110,9 @@ export default component$(() => {
           </div>
 
           <form class="find" action="/" method="get">
-            {have.length > 0 && <input type="hidden" name="have" value={have.join(",")} />}
+            {have.length > 0 && (
+              <input type="hidden" name="have" value={have.join(",")} />
+            )}
             <label class="hand" for="add">
               Add a flavour
             </label>
@@ -157,7 +166,9 @@ export default component$(() => {
           )}
 
           <details class="browse" open={have.length === 0}>
-            <summary class="hand">Browse all {FLAVOURS.length} flavours</summary>
+            <summary class="hand">
+              Browse all {FLAVOURS.length} flavours
+            </summary>
             {FAMILIES.map((family) => (
               <div class="family" key={family}>
                 <h3 class="small-caps">
@@ -199,8 +210,8 @@ export default component$(() => {
           <div class={["board", touched.value && "live"]}>
             {have.length === 0 && (
               <p class="empty hand">
-                Pick a flavour from the rim of the plate, or from the list, to see
-                what goes with it.
+                Pick a flavour from the rim of the plate, or from the list, to
+                see what goes with it.
               </p>
             )}
             {all.length > 0 && (
@@ -232,10 +243,10 @@ export default component$(() => {
       </div>
 
       <footer>
-        Pairings from <cite>The Flavour Thesaurus</cite> by Niki Segnit (2010): 99
-        flavours in 16 families. Only which flavours pair is used here; read the
-        book for why. <Link href="/pantry">See all 99 drawn</Link>. The look is inspired by
-        Minicharts by April Zhu.
+        Pairings from <cite>The Flavour Thesaurus</cite> by Niki Segnit (2010):
+        99 flavours in 16 families. Only which flavours pair is used here; read
+        the book for why. <Link href="/pantry">See all 99 drawn</Link>. The look
+        is inspired by Minicharts by April Zhu.
       </footer>
     </div>
   );
@@ -278,17 +289,10 @@ const Tags = component$<{
   </div>
 ));
 
-export const head: DocumentHead = ({ resolveValue }) => {
+export const head: DocumentHead = ({ resolveValue, url }) => {
   const { have } = resolveValue(useCupboard);
-  return {
-    title: have.length
-      ? `What goes with ${listOf(have.map(nameOf))}`
-      : "What goes with what",
-    meta: [
-      {
-        name: "description",
-        content: "Find flavours that pair with what's in the cupboard.",
-      },
-    ],
-  };
+  const title = have.length
+    ? `What goes with ${listOf(have.map(nameOf))}`
+    : SITE;
+  return { title, meta: shareMeta(url, title) };
 };
