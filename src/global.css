@@ -1,0 +1,524 @@
+/*
+ * The look follows Minicharts by April Zhu (MIT): a desk, sheets of paper with
+ * a fine ink edge, serif names, handwritten notes and one red pen.
+ */
+:root {
+  --desk: #e3dac8;
+  --paper: #fbf6ec;
+  --ink: #2a2b2f;
+  --soft: #6f6150;
+  --line: #8a8174;
+  --red: #b23a38;
+  --shade: #cdbfa8;
+  --serif: "Young Serif", Georgia, serif;
+  --hand: Gaegu, "DM Sans", sans-serif;
+  --sans: "DM Sans", system-ui, sans-serif;
+  /* a hand-drawn edge: no two corners quite the same */
+  --wobbly: 255px 12px 225px 10px / 10px 225px 12px 255px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--desk);
+  color: var(--ink);
+  font: 400 16px/1.45 var(--sans);
+  padding: 28px max(16px, env(safe-area-inset-left)) 40px;
+}
+
+a {
+  color: inherit;
+}
+
+.page {
+  max-width: 1240px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.hand {
+  font-family: var(--hand);
+  font-size-adjust: 0.5;
+}
+.red {
+  color: var(--red);
+}
+.soft {
+  color: var(--soft);
+}
+.small-caps {
+  font: 400 14px/1.2 var(--hand);
+  font-size-adjust: 0.43;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--soft);
+  margin: 0;
+}
+
+/* Header ------------------------------------------------------------------ */
+
+.top h1 {
+  font: 400 clamp(36px, 8vw, 64px) / 1 var(--serif);
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+.top p {
+  font-size: 20px;
+  margin: 10px 0 0;
+}
+
+/* Sheets ------------------------------------------------------------------ */
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(280px, 360px) minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+@media (max-width: 820px) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.sheet {
+  background: var(--paper);
+  border: 1px solid var(--ink);
+  border-radius: 3px;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.cap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 12px;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--ink);
+}
+.cap h2 {
+  font: 400 22px/1.15 var(--serif);
+  margin: 0;
+}
+.cap p {
+  font-size: 16.5px;
+  margin: 0;
+}
+
+/* The cupboard ------------------------------------------------------------ */
+
+.find {
+  padding: 14px 14px 6px;
+}
+.find label {
+  font-size: 17px;
+  color: var(--soft);
+}
+.find-row {
+  display: flex;
+  gap: 8px;
+  align-items: end;
+}
+.find input {
+  flex: 1;
+  min-width: 0;
+  font: 400 22px/1.2 var(--hand);
+  font-size-adjust: 0.5;
+  color: var(--ink);
+  background: transparent;
+  border: 0;
+  border-bottom: 1.2px solid var(--ink);
+  padding: 4px 2px;
+}
+.find input::placeholder {
+  color: var(--line);
+}
+.find input:focus {
+  outline: none;
+  border-bottom-color: var(--red);
+}
+.find button {
+  font: 400 17px/1 var(--hand);
+  font-size-adjust: 0.5;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1.2px solid var(--ink);
+  border-radius: var(--wobbly);
+  padding: 7px 14px 6px;
+  cursor: pointer;
+}
+.find button:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+.find p {
+  margin: 8px 0 0;
+}
+
+/* jars stand on a shelf: a ruled plank under each row */
+.shelf {
+  list-style: none;
+  margin: 10px 14px 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(78px, 1fr));
+  row-gap: 14px;
+  background: repeating-linear-gradient(
+    to bottom,
+    transparent 0 79px,
+    var(--line) 79px 80.2px,
+    transparent 80.2px 94px
+  );
+}
+.shelf li {
+  position: relative;
+  height: 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  text-align: center;
+}
+.jar {
+  display: block;
+}
+.jar-name {
+  font: 400 15px/1.05 var(--hand);
+  font-size-adjust: 0.5;
+  padding: 3px 2px 4px;
+  min-height: 2.1em;
+  display: flex;
+  align-items: center;
+}
+.take {
+  position: absolute;
+  top: 0;
+  right: 6px;
+  width: 22px;
+  height: 22px;
+  display: grid;
+  place-items: center;
+  font: 400 18px/1 var(--hand);
+  text-decoration: none;
+  color: var(--soft);
+  border-radius: 50%;
+}
+.take:hover,
+.take:focus-visible {
+  color: var(--red);
+  outline: 1.2px solid var(--red);
+}
+.clear {
+  align-self: flex-end;
+  margin: 10px 14px 0;
+  font-size: 16px;
+  color: var(--soft);
+}
+
+.browse {
+  margin-top: 14px;
+  border-top: 1px dashed var(--shade);
+  padding: 10px 14px 14px;
+}
+.browse summary {
+  font-size: 17px;
+  cursor: pointer;
+  color: var(--soft);
+}
+.family {
+  margin-top: 12px;
+}
+.family h3 {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.swatch {
+  width: 12px;
+  height: 12px;
+  border: 1px solid var(--ink);
+  border-radius: 50%;
+}
+.family ul {
+  list-style: none;
+  margin: 6px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.chip {
+  display: inline-block;
+  font: 400 15px/1 var(--hand);
+  font-size-adjust: 0.5;
+  text-decoration: none;
+  border: 1px solid var(--line);
+  border-radius: var(--wobbly);
+  padding: 5px 9px 4px;
+}
+a.chip:hover,
+a.chip:focus-visible {
+  border-color: var(--ink);
+  background: #fff;
+  outline: none;
+}
+.chip.in {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
+}
+
+/* What to add -------------------------------------------------------------- */
+
+.board {
+  padding: 6px 14px 16px;
+}
+.empty {
+  font-size: 19px;
+  color: var(--soft);
+  max-width: 46ch;
+  margin: 18px 0;
+}
+.group {
+  margin-top: 12px;
+}
+.tags {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 10px;
+}
+
+/* a parcel tag: a wash band in the family's colour, the name in serif */
+.tag {
+  position: relative;
+  display: grid;
+  gap: 3px;
+  height: 100%;
+  padding: 10px 12px 10px 20px;
+  text-decoration: none;
+  background: linear-gradient(to right, var(--wash) 0 9px, #fffdf7 9px);
+  border: 1.15px solid var(--ink);
+  border-radius: 3px 10px 10px 3px;
+  outline: none;
+  transition:
+    opacity 0.18s,
+    transform 0.22s cubic-bezier(0.3, 0.8, 0.3, 1);
+}
+.tag::before {
+  /* the hole for the string */
+  content: "";
+  position: absolute;
+  top: 9px;
+  right: 9px;
+  width: 7px;
+  height: 7px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--desk);
+}
+.tag-name {
+  font: 400 18px/1.15 var(--serif);
+  padding-right: 12px;
+}
+.tag-family {
+  font-size: 12.5px;
+}
+.dots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 3px;
+}
+.dots i {
+  width: 9px;
+  height: 9px;
+  border: 1px solid var(--ink);
+  border-radius: 50%;
+}
+.dots i.hit {
+  background: var(--ink);
+}
+
+/* the red pen rings the flavours that go with everything */
+.tag.ringed {
+  box-shadow: 0 0 0 2.5px var(--paper), 0 0 0 3.6px var(--red);
+}
+
+/* touch one: it lifts, the rest dim */
+.live .tag:not(.on) {
+  opacity: 0.36;
+}
+.tag.on {
+  transform: translateY(-4px);
+}
+.tag:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 2px;
+}
+
+.note {
+  margin: 0;
+  padding: 10px 14px 12px;
+  min-height: calc(2.5em + 22px);
+  border-top: 1px dashed var(--shade);
+  font-size: 18px;
+  line-height: 1.25;
+  color: var(--red);
+}
+@media (min-width: 821px) {
+  .ideas .note {
+    position: sticky;
+    bottom: 0;
+    background: var(--paper);
+  }
+}
+
+footer {
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--soft);
+  border-top: 1px solid var(--shade);
+  padding-top: 12px;
+  max-width: 62ch;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tag {
+    transition: none;
+  }
+}
+
+/* The pantry -------------------------------------------------------------- */
+
+.pantry {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 14px;
+  align-items: start;
+}
+.pantry .cap h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.pantry ul {
+  list-style: none;
+  margin: 0;
+  padding: 10px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(84px, 1fr));
+  gap: 4px;
+}
+.pantry a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 6px 2px;
+  text-decoration: none;
+  text-align: center;
+  font: 400 15px/1.1 var(--hand);
+  font-size-adjust: 0.5;
+  border-radius: 6px;
+}
+.pantry a:hover,
+.pantry a:focus-visible {
+  background: #fff;
+  outline: 1px solid var(--ink);
+}
+
+/* The plate ---------------------------------------------------------------- */
+
+.plate {
+  display: block;
+  width: min(100%, 680px);
+  height: auto;
+  margin: 12px auto 0;
+  overflow: visible;
+}
+.plate-family {
+  font: 400 13.5px/1 var(--hand);
+  font-size-adjust: 0.43;
+  letter-spacing: 1px;
+  fill: var(--ink);
+}
+.plate-label {
+  font: 400 14px/1 var(--hand);
+  font-size-adjust: 0.5;
+  fill: var(--soft);
+}
+.plate-hint {
+  font: 400 24px/1 var(--hand);
+  font-size-adjust: 0.5;
+  fill: var(--red);
+}
+.slot {
+  cursor: pointer;
+  outline: none;
+  transition: opacity 0.18s;
+}
+.slot .hit {
+  fill: transparent;
+}
+.slot.goes .plate-label,
+.slot.in .plate-label {
+  fill: var(--ink);
+}
+.slot.in .plate-label {
+  font-weight: 700;
+}
+.slot:focus-visible .hit {
+  fill: rgba(178, 58, 56, 0.08);
+}
+.plate.live .slot:not(.on):not(.in) {
+  opacity: 0.3;
+}
+.slot.on .plate-label {
+  fill: var(--red);
+}
+.string {
+  fill: none;
+  stroke: var(--line);
+  stroke-width: 0.7;
+  opacity: 0.45;
+  transition: opacity 0.18s;
+}
+.plate.live .string {
+  opacity: 0.08;
+}
+.plate.live .string.on {
+  stroke: var(--red);
+  stroke-width: 1.4;
+  opacity: 1;
+}
+
+.tag {
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+.tag-food {
+  grid-column: 2;
+  grid-row: 1 / span 3;
+  align-self: end;
+  margin: 0 -4px -4px 0;
+}
+.tag-name,
+.tag-family,
+.dots {
+  grid-column: 1;
+}
+@media (prefers-reduced-motion: reduce) {
+  .slot,
+  .string {
+    transition: none;
+  }
+}
