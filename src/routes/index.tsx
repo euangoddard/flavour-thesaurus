@@ -216,7 +216,7 @@ export default component$(() => {
             )}
             {all.length > 0 && (
               <Tags
-                title={`Goes with all ${have.length}`}
+                title={have.length === 2 ? "Goes with both" : `Goes with all ${have.length}`}
                 items={all}
                 have={have}
                 touched={touched}
