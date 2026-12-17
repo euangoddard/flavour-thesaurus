@@ -1,6 +1,7 @@
 # What goes with what
 
-A Qwik v2 app that suggests flavours to add, from what's already in the cupboard.
+A Qwik v2 app that suggests flavours to add, from what's already in the cupboard:
+<https://what-goes-with-what.euans.space>.
 
 Pairings come from _The Flavour Thesaurus_ by Niki Segnit (2010): 99 flavours in 16 families and
 1,089 pairings. Only the flavour names, their families and which ones pair are kept. The book's
@@ -73,7 +74,8 @@ npm run serve        # runs dist/ in the Workers runtime, on http://localhost:87
 npm run deploy       # wrangler deploy: needs `npx wrangler login` first
 ```
 
-`wrangler.jsonc` configures the Worker, named `what-goes-with-what`. Its static-files binding must be called
+`wrangler.jsonc` configures the Worker, named `what-goes-with-what`, served at
+<https://what-goes-with-what.euans.space> (a custom domain on the `euans.space` zone). Its static-files binding must be called
 `ASSETS`, because Qwik's middleware hands missing files to `env.ASSETS`. After changing `wrangler.jsonc`, run
 `npm run cf-typegen` to regenerate `worker-configuration.d.ts`. `public/_headers` gives the hashed `/build/` and
 `/assets/` files a year-long cache.
