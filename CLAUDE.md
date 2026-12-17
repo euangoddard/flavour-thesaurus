@@ -1,0 +1,64 @@
+# CLAUDE.md
+
+A Qwik v2 app (`@qwik.dev/core` and `@qwik.dev/router`, 2.0 release candidate) that suggests flavours to
+add from what's in the cupboard. See README.md for what's on the page and how it fits together.
+
+## Commands
+
+- `npm run dev`: the dev server, on port 5173.
+- `npm run build.types` and `npm run lint`: run both before saying a change is done.
+- `npm run build`: a production build, which also type-checks and lints. Its "Missing an integration"
+  warning is expected: there's no deployment adapter yet.
+
+## Copyright
+
+The pairings come from _The Flavour Thesaurus_ by Niki Segnit.
+
+- Keep only flavour names, families, aliases and which pairs go together.
+- Never commit the PDF, its extracted text (`book.txt`) or any of the book's prose. `.gitignore` already
+  covers `*.pdf` and `book.txt`.
+- Don't send the PDF or its text to a model. Parse it locally with `scripts/extract_pairings.py`.
+- The plate and the food drawings are original. Don't copy the book's flavour wheel or illustrations.
+
+## Data
+
+- `src/data/pairings.json` is generated. Change `scripts/extract_pairings.py`, then rebuild it with the
+  commands in README.md. Don't edit the JSON by hand.
+- Flavour ids are lowercase and hyphenated (`black-pudding`). They appear in URLs (`/?have=lamb,mint`),
+  so changing one breaks shared links.
+- Every flavour id needs a drawing in `src/lib/foods.ts`; `drawnFoods()` lists the ones that have one.
+
+## State
+
+- The cupboard lives only in the URL. `useCupboard` (a `routeLoader$` in `src/routes/index.tsx`) works out
+  the suggestions on the server, so every page can be shared and works without JavaScript. Keep it that
+  way: no client-only state for the cupboard.
+- `touched` (a signal) is the one piece of client state: what the pointer or focus is on, which drives
+  the highlighting and the note line.
+
+## Qwik gotchas
+
+- Inside an `<svg>`, don't use `<Link>`: an SVG anchor's `href` is an `SVGAnimatedString`, and `<Link>`
+  passes it to `new URL()`. Use a plain `<a href>` with `useNavigate`, as `src/components/plate.tsx` does.
+- On SVG elements, pass `class` as a string built with `classes()` from `src/lib/classes.ts`, not as an
+  array: Qwik didn't update array classes on SVG after a client-side navigation.
+- A Qwik `<Form>` is for actions. The search box is a plain `<form method="get" action="/">`.
+- Qwik's input type has no `list` prop, so the search box sets it with `{...{ list: "flavour-names" }}`.
+
+## Look
+
+The style follows Minicharts by April Zhu (MIT): use it as a steer, not a template to copy.
+
+- Colours: desk `#e3dac8`, paper `#fbf6ec`, ink `#2a2b2f`, soft `#6f6150` and one red pen, `#b23a38`,
+  for emphasis only.
+- Fonts: Young Serif for names, Gaegu for handwritten notes, DM Sans for text.
+- Family colours are in `src/lib/families.ts`.
+- Food drawings sit in a 40×40 box: flat colours like the real food, an ink outline about 1.1–1.25 wide,
+  thinner detail lines in a darker tone of the fill (`dk()`), and a soft shadow. Check new ones on `/pantry`.
+- Sizes on the plate are to scale: a dot's area is how many cupboard flavours it goes with.
+
+## Known gaps
+
+- On a phone, the plate's flavour names are too small to read.
+- On touch screens, tapping a flavour on the plate navigates straight away, so the note only flashes.
+- The client bundle includes `pairings.json` (about 22 KB), because the note line uses `pairsWith`.
