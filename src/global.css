@@ -375,6 +375,17 @@ a.chip:focus-visible {
   line-height: 1.25;
   color: var(--red);
 }
+@media (max-width: 820px) {
+  .ideas .board {
+    order: 1;
+  }
+  .ideas .plate {
+    order: 2;
+  }
+  .ideas .note {
+    order: 3;
+  }
+}
 @media (min-width: 821px) {
   .ideas .note {
     position: sticky;
