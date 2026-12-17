@@ -94,7 +94,7 @@ export default component$(() => {
       <header class="top">
         <h1>What goes with what</h1>
         <p class="hand red">
-          Tell it what's in the cupboard. It'll tell you what to add.
+          Tell me what's in the cupboard. I'll tell you what to add.
         </p>
       </header>
 
