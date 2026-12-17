@@ -1,0 +1,9 @@
+# Anthropic's training crawler: keep it off the whole site.
+User-agent: ClaudeBot
+Disallow: /
+
+# Everyone else may crawl the home page, but not each cupboard: every
+# ?have= combination is its own URL, so there are endlessly many.
+User-agent: *
+Disallow: /?have=
+Allow: /
