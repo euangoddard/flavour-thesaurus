@@ -225,7 +225,10 @@ export const Plate = component$<{
             href={href}
             onClick$={[
               keepClicksForNewTabs,
-              $((e: MouseEvent) => e.defaultPrevented && nav(href)),
+              $(
+                (e: MouseEvent) =>
+                  e.defaultPrevented && nav(href, { scroll: false }),
+              ),
             ]}
             class={classes(
               "slot",

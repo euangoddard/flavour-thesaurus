@@ -150,6 +150,7 @@ export default component$(() => {
                       <span class="jar-name">{f.name}</span>
                       <Link
                         class="take"
+                        scroll={false}
                         href={hrefFor(have.filter((h) => h !== id))}
                         aria-label={`Take ${f.name} out`}
                       >
@@ -159,7 +160,7 @@ export default component$(() => {
                   );
                 })}
               </ul>
-              <Link class="hand clear" href="/">
+              <Link class="hand clear" href="/" scroll={false}>
                 Empty the cupboard
               </Link>
             </>
@@ -183,7 +184,11 @@ export default component$(() => {
                           {f.name}
                         </span>
                       ) : (
-                        <Link class="chip" href={hrefFor([...have, f.id])}>
+                        <Link
+                          class="chip"
+                          href={hrefFor([...have, f.id])}
+                          scroll={false}
+                        >
                           {f.name}
                         </Link>
                       )}
@@ -216,7 +221,11 @@ export default component$(() => {
             )}
             {all.length > 0 && (
               <Tags
-                title={have.length === 2 ? "Goes with both" : `Goes with all ${have.length}`}
+                title={
+                  have.length === 2
+                    ? "Goes with both"
+                    : `Goes with all ${have.length}`
+                }
                 items={all}
                 have={have}
                 touched={touched}
@@ -269,6 +278,7 @@ const Tags = component$<{
           <Link
             class={["tag", ringed && "ringed", touched.value === s.id && "on"]}
             href={hrefFor([...have, s.id])}
+            scroll={false}
             style={{ "--wash": wash(s.family) }}
             aria-label={`Add ${s.name}: goes with ${listOf(s.matches.map(nameOf))}`}
             onPointerEnter$={() => (touched.value = s.id)}
