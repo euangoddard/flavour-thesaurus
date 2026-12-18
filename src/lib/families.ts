@@ -8,7 +8,7 @@ const WASH: Record<string, string> = {
   Cheesy: "#e3c999",
   Earthy: "#b3a08a",
   Mustardy: "#cdb456",
-  Sulfurous: "#d9d2a6",
+  Sulphurous: "#d9d2a6",
   Marine: "#96adc7",
   "Brine & Salt": "#c7cbcd",
   "Green & Grassy": "#a0cab4",

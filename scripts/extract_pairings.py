@@ -35,14 +35,33 @@ FAMILIES = [
 
 # Composite headings described in the book's introduction.
 ALIASES = {
-    "Anise": ["fennel", "tarragon", "licorice", "liquorice", "pastis", "star anise"],
+    "Anise": ["fennel", "tarragon", "licorice", "liquorice", "pastis", "star anise", "anise"],
     "Bacon": ["ham"],
     "Cabbage": ["brussels sprouts"],
     "Prosciutto": ["cured ham", "parma ham"],
-    "Eggplant": ["aubergine"],
-    "Cilantro": ["coriander leaf"],
-    "Rutabaga": ["swede"],
-    "Bell Pepper": ["capsicum"],
+    "Eggplant": ["eggplant"],
+    "Cilantro": ["cilantro"],
+    "Rutabaga": ["rutabaga"],
+    "Bell Pepper": ["bell pepper", "capsicum"],
+    "Beet": ["beet"],
+    "Chili": ["chili"],
+    "Black Currant": ["black currant"],
+    "Goat Cheese": ["goat cheese"],
+}
+
+# The book is the US edition. These are the British names shown to people. Ids
+# are still made from the book's names, so shared links (`?have=eggplant`) keep working.
+BRITISH = {
+    "Eggplant": "Aubergine",
+    "Cilantro": "Coriander Leaf",
+    "Rutabaga": "Swede",
+    "Bell Pepper": "Sweet Pepper",
+    "Beet": "Beetroot",
+    "Chili": "Chilli",
+    "Black Currant": "Blackcurrant",
+    "Goat Cheese": "Goat's Cheese",
+    "Anise": "Aniseed",
+    "Sulfurous": "Sulphurous",
 }
 
 # Known typos in the source text.
@@ -92,12 +111,17 @@ def main(src: str, dest: str) -> None:
         raise SystemExit(f"stopped at section {names[current]}")
 
     flavours = [
-        {"id": slug(n), "name": n, "family": fam, "aliases": ALIASES.get(n, [])}
+        {
+            "id": slug(n),
+            "name": BRITISH.get(n, n),
+            "family": BRITISH.get(fam, fam),
+            "aliases": ALIASES.get(n, []),
+        }
         for fam, ns in FAMILIES for n in ns
     ]
     out = {
         "source": "The Flavour Thesaurus, Niki Segnit (2010)",
-        "families": [f for f, _ in FAMILIES],
+        "families": [BRITISH.get(f, f) for f, _ in FAMILIES],
         "flavours": flavours,
         "pairings": sorted([list(e) for e in edges]),
     }

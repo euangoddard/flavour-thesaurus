@@ -34,7 +34,7 @@ for (const f of FLAVOURS) {
 
 export const flavour = (id: string): Flavour | undefined => byId.get(id);
 
-/** Finds a flavour from its name, id or an alias such as "aubergine". */
+/** Finds a flavour from its name, id or an alias such as "eggplant". */
 export const lookup = (text: string): Flavour | undefined => {
   const id = byWord.get(text.trim().toLowerCase().replace(/\s+/g, " "));
   return id ? byId.get(id) : undefined;

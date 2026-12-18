@@ -12,7 +12,7 @@ paper sheets with a fine ink edge, serif names, handwritten notes and one red pe
 
 ## What's on the page
 
-- **The cupboard**: what you have, drawn on a shelf. Add by name (aliases such as "aubergine" work) or browse.
+- **The cupboard**: what you have, drawn on a shelf. Add by name (aliases such as "eggplant" work) or browse.
 - **The plate**: the 99 flavours round a plate whose rim is painted in the 16 families, each flavour taking
   an equal slice. Strings join each cupboard flavour to what it goes with; a dot's area is how many cupboard
   flavours it goes with, and the red pen rings those that go with all of them. Touch anything to light up its
@@ -48,7 +48,7 @@ Latin and Latin Extended subsets only.
 - `src/components/plate.tsx`: the plate.
 - `src/routes/index.tsx`: the chosen flavours live in the URL (`/?have=lamb,mint`), so `routeLoader$`
   works out the suggestions on the server and every page can be shared and works without JavaScript.
-  The search box sends `?add=…`, which `onGet` turns into a flavour (aliases such as "aubergine" work).
+  The search box sends `?add=…`, which `onGet` turns into a flavour (aliases such as "eggplant" work).
 - `src/routes/pantry/index.tsx`: every drawing, by family.
 
 ### Qwik and SVG

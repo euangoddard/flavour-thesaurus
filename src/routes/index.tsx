@@ -21,7 +21,7 @@ import {
   type Suggestion,
 } from "~/lib/pairings";
 
-/** The search box sends `?add=aubergine`: turn it into a flavour and a clean URL. */
+/** The search box sends `?add=eggplant`: turn it into a flavour and a clean URL. */
 export const onGet: RequestHandler = ({ url, redirect }) => {
   const add = url.searchParams.get("add");
   if (add === null) return;

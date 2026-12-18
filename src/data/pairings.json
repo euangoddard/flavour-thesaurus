@@ -6,7 +6,7 @@
   "Cheesy",
   "Earthy",
   "Mustardy",
-  "Sulfurous",
+  "Sulphurous",
   "Marine",
   "Brine & Salt",
   "Green & Grassy",
@@ -75,9 +75,11 @@
   },
   {
    "id": "goat-cheese",
-   "name": "Goat Cheese",
+   "name": "Goat's Cheese",
    "family": "Cheesy",
-   "aliases": []
+   "aliases": [
+    "goat cheese"
+   ]
   },
   {
    "id": "washed-rind-cheese",
@@ -111,10 +113,10 @@
   },
   {
    "id": "eggplant",
-   "name": "Eggplant",
+   "name": "Aubergine",
    "family": "Earthy",
    "aliases": [
-    "aubergine"
+    "eggplant"
    ]
   },
   {
@@ -125,9 +127,11 @@
   },
   {
    "id": "beet",
-   "name": "Beet",
+   "name": "Beetroot",
    "family": "Earthy",
-   "aliases": []
+   "aliases": [
+    "beet"
+   ]
   },
   {
    "id": "potato",
@@ -162,65 +166,65 @@
   {
    "id": "onion",
    "name": "Onion",
-   "family": "Sulfurous",
+   "family": "Sulphurous",
    "aliases": []
   },
   {
    "id": "garlic",
    "name": "Garlic",
-   "family": "Sulfurous",
+   "family": "Sulphurous",
    "aliases": []
   },
   {
    "id": "truffle",
    "name": "Truffle",
-   "family": "Sulfurous",
+   "family": "Sulphurous",
    "aliases": []
   },
   {
    "id": "cabbage",
    "name": "Cabbage",
-   "family": "Sulfurous",
+   "family": "Sulphurous",
    "aliases": [
     "brussels sprouts"
    ]
   },
   {
    "id": "rutabaga",
-   "name": "Rutabaga",
-   "family": "Sulfurous",
+   "name": "Swede",
+   "family": "Sulphurous",
    "aliases": [
-    "swede"
+    "rutabaga"
    ]
   },
   {
    "id": "cauliflower",
    "name": "Cauliflower",
-   "family": "Sulfurous",
+   "family": "Sulphurous",
    "aliases": []
   },
   {
    "id": "broccoli",
    "name": "Broccoli",
-   "family": "Sulfurous",
+   "family": "Sulphurous",
    "aliases": []
   },
   {
    "id": "globe-artichoke",
    "name": "Globe Artichoke",
-   "family": "Sulfurous",
+   "family": "Sulphurous",
    "aliases": []
   },
   {
    "id": "asparagus",
    "name": "Asparagus",
-   "family": "Sulfurous",
+   "family": "Sulphurous",
    "aliases": []
   },
   {
    "id": "egg",
    "name": "Egg",
-   "family": "Sulfurous",
+   "family": "Sulphurous",
    "aliases": []
   },
   {
@@ -296,7 +300,7 @@
   },
   {
    "id": "anise",
-   "name": "Anise",
+   "name": "Aniseed",
    "family": "Green & Grassy",
    "aliases": [
     "fennel",
@@ -304,7 +308,8 @@
     "licorice",
     "liquorice",
     "pastis",
-    "star anise"
+    "star anise",
+    "anise"
    ]
   },
   {
@@ -327,10 +332,10 @@
   },
   {
    "id": "cilantro",
-   "name": "Cilantro",
+   "name": "Coriander Leaf",
    "family": "Green & Grassy",
    "aliases": [
-    "coriander leaf"
+    "cilantro"
    ]
   },
   {
@@ -347,17 +352,20 @@
   },
   {
    "id": "bell-pepper",
-   "name": "Bell Pepper",
+   "name": "Sweet Pepper",
    "family": "Green & Grassy",
    "aliases": [
+    "bell pepper",
     "capsicum"
    ]
   },
   {
    "id": "chili",
-   "name": "Chili",
+   "name": "Chilli",
    "family": "Green & Grassy",
-   "aliases": []
+   "aliases": [
+    "chili"
+   ]
   },
   {
    "id": "basil",
@@ -583,9 +591,11 @@
   },
   {
    "id": "black-currant",
-   "name": "Black Currant",
+   "name": "Blackcurrant",
    "family": "Berry & Bush",
-   "aliases": []
+   "aliases": [
+    "black currant"
+   ]
   },
   {
    "id": "blackberry",
