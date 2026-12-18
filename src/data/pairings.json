@@ -1,5 +1,5 @@
 {
- "source": "The Flavour Thesaurus, Niki Segnit (2010)",
+ "source": "The Flavour Thesaurus (2010) and The Flavour Thesaurus: More Flavours (2023), Niki Segnit",
  "families": [
   "Roasted",
   "Meaty",
@@ -16,7 +16,24 @@
   "Creamy Fruity",
   "Citrusy",
   "Berry & Bush",
-  "Floral Fruity"
+  "Floral Fruity",
+  "Caramel Roasted",
+  "Leguminous",
+  "Flower & Meadow",
+  "Prunus",
+  "Dried Fruit",
+  "Sour Fruity",
+  "Cruciferous",
+  "Zesty Woody",
+  "Sweet Starchy",
+  "Animalic",
+  "Allium",
+  "Nutty Milky",
+  "Light Green",
+  "Herbal",
+  "Spicy Woody",
+  "Sweet Woody",
+  "Dark Green"
  ],
  "flavours": [
   {
@@ -524,6 +541,12 @@
    "aliases": []
   },
   {
+   "id": "sweet-potato",
+   "name": "Sweet Potato",
+   "family": "Creamy Fruity",
+   "aliases": []
+  },
+  {
    "id": "orange",
    "name": "Orange",
    "family": "Citrusy",
@@ -644,9 +667,513 @@
    "name": "White Chocolate",
    "family": "Floral Fruity",
    "aliases": []
+  },
+  {
+   "id": "pomegranate",
+   "name": "Pomegranate",
+   "family": "Floral Fruity",
+   "aliases": []
+  },
+  {
+   "id": "cranberry",
+   "name": "Cranberry",
+   "family": "Floral Fruity",
+   "aliases": []
+  },
+  {
+   "id": "gooseberry",
+   "name": "Gooseberry",
+   "family": "Floral Fruity",
+   "aliases": []
+  },
+  {
+   "id": "lychee",
+   "name": "Lychee",
+   "family": "Floral Fruity",
+   "aliases": []
+  },
+  {
+   "id": "elderflower",
+   "name": "Elderflower",
+   "family": "Floral Fruity",
+   "aliases": []
+  },
+  {
+   "id": "miso",
+   "name": "Miso",
+   "family": "Caramel Roasted",
+   "aliases": []
+  },
+  {
+   "id": "wholegrain-rice",
+   "name": "Wholegrain Rice",
+   "family": "Caramel Roasted",
+   "aliases": [
+    "brown rice"
+   ]
+  },
+  {
+   "id": "rye",
+   "name": "Rye",
+   "family": "Caramel Roasted",
+   "aliases": []
+  },
+  {
+   "id": "barley",
+   "name": "Barley",
+   "family": "Caramel Roasted",
+   "aliases": []
+  },
+  {
+   "id": "black-bean",
+   "name": "Black Bean",
+   "family": "Leguminous",
+   "aliases": []
+  },
+  {
+   "id": "kidney-bean",
+   "name": "Kidney Bean",
+   "family": "Leguminous",
+   "aliases": []
+  },
+  {
+   "id": "white-bean",
+   "name": "White Bean",
+   "family": "Leguminous",
+   "aliases": [
+    "cannellini bean",
+    "haricot bean"
+   ]
+  },
+  {
+   "id": "lentil",
+   "name": "Lentil",
+   "family": "Leguminous",
+   "aliases": []
+  },
+  {
+   "id": "buckwheat",
+   "name": "Buckwheat",
+   "family": "Flower & Meadow",
+   "aliases": []
+  },
+  {
+   "id": "oat",
+   "name": "Oat",
+   "family": "Flower & Meadow",
+   "aliases": []
+  },
+  {
+   "id": "corn",
+   "name": "Corn",
+   "family": "Flower & Meadow",
+   "aliases": [
+    "sweetcorn",
+    "maize"
+   ]
+  },
+  {
+   "id": "honey",
+   "name": "Honey",
+   "family": "Flower & Meadow",
+   "aliases": []
+  },
+  {
+   "id": "elderberry",
+   "name": "Elderberry",
+   "family": "Prunus",
+   "aliases": []
+  },
+  {
+   "id": "plum",
+   "name": "Plum",
+   "family": "Prunus",
+   "aliases": []
+  },
+  {
+   "id": "prune",
+   "name": "Prune",
+   "family": "Dried Fruit",
+   "aliases": []
+  },
+  {
+   "id": "raisin",
+   "name": "Raisin",
+   "family": "Dried Fruit",
+   "aliases": []
+  },
+  {
+   "id": "tamarind",
+   "name": "Tamarind",
+   "family": "Dried Fruit",
+   "aliases": []
+  },
+  {
+   "id": "date",
+   "name": "Date",
+   "family": "Dried Fruit",
+   "aliases": []
+  },
+  {
+   "id": "quince",
+   "name": "Quince",
+   "family": "Sour Fruity",
+   "aliases": []
+  },
+  {
+   "id": "yogurt",
+   "name": "Yogurt",
+   "family": "Sour Fruity",
+   "aliases": [
+    "yoghurt"
+   ]
+  },
+  {
+   "id": "sorrel",
+   "name": "Sorrel",
+   "family": "Sour Fruity",
+   "aliases": []
+  },
+  {
+   "id": "yuzu",
+   "name": "Yuzu",
+   "family": "Sour Fruity",
+   "aliases": []
+  },
+  {
+   "id": "passionfruit",
+   "name": "Passionfruit",
+   "family": "Sour Fruity",
+   "aliases": [
+    "passion fruit"
+   ]
+  },
+  {
+   "id": "papaya",
+   "name": "Papaya",
+   "family": "Cruciferous",
+   "aliases": []
+  },
+  {
+   "id": "turnip",
+   "name": "Turnip",
+   "family": "Cruciferous",
+   "aliases": []
+  },
+  {
+   "id": "radish",
+   "name": "Radish",
+   "family": "Cruciferous",
+   "aliases": []
+  },
+  {
+   "id": "kale",
+   "name": "Kale",
+   "family": "Cruciferous",
+   "aliases": []
+  },
+  {
+   "id": "mustard",
+   "name": "Mustard",
+   "family": "Cruciferous",
+   "aliases": []
+  },
+  {
+   "id": "turmeric",
+   "name": "Turmeric",
+   "family": "Zesty Woody",
+   "aliases": []
+  },
+  {
+   "id": "jerusalem-artichoke",
+   "name": "Jerusalem Artichoke",
+   "family": "Sweet Starchy",
+   "aliases": [
+    "sunchoke"
+   ]
+  },
+  {
+   "id": "dried-pea",
+   "name": "Dried Pea",
+   "family": "Sweet Starchy",
+   "aliases": [
+    "split pea"
+   ]
+  },
+  {
+   "id": "chickpea",
+   "name": "Chickpea",
+   "family": "Sweet Starchy",
+   "aliases": [
+    "garbanzo bean"
+   ]
+  },
+  {
+   "id": "broad-bean",
+   "name": "Broad Bean",
+   "family": "Animalic",
+   "aliases": [
+    "fava bean"
+   ]
+  },
+  {
+   "id": "cheese",
+   "name": "Cheese",
+   "family": "Animalic",
+   "aliases": []
+  },
+  {
+   "id": "leek",
+   "name": "Leek",
+   "family": "Allium",
+   "aliases": []
+  },
+  {
+   "id": "chive",
+   "name": "Chive",
+   "family": "Allium",
+   "aliases": []
+  },
+  {
+   "id": "chicory",
+   "name": "Chicory",
+   "family": "Nutty Milky",
+   "aliases": [
+    "endive"
+   ]
+  },
+  {
+   "id": "lettuce",
+   "name": "Lettuce",
+   "family": "Nutty Milky",
+   "aliases": []
+  },
+  {
+   "id": "tofu",
+   "name": "Tofu",
+   "family": "Nutty Milky",
+   "aliases": []
+  },
+  {
+   "id": "sesame",
+   "name": "Sesame",
+   "family": "Nutty Milky",
+   "aliases": []
+  },
+  {
+   "id": "poppy-seed",
+   "name": "Poppy Seed",
+   "family": "Nutty Milky",
+   "aliases": []
+  },
+  {
+   "id": "cashew",
+   "name": "Cashew",
+   "family": "Nutty Milky",
+   "aliases": []
+  },
+  {
+   "id": "pistachio",
+   "name": "Pistachio",
+   "family": "Light Green",
+   "aliases": []
+  },
+  {
+   "id": "caraway",
+   "name": "Caraway",
+   "family": "Herbal",
+   "aliases": []
+  },
+  {
+   "id": "oregano",
+   "name": "Oregano",
+   "family": "Herbal",
+   "aliases": []
+  },
+  {
+   "id": "nigella-seed",
+   "name": "Nigella Seed",
+   "family": "Herbal",
+   "aliases": [
+    "black onion seed",
+    "kalonji"
+   ]
+  },
+  {
+   "id": "allspice",
+   "name": "Allspice",
+   "family": "Spicy Woody",
+   "aliases": []
+  },
+  {
+   "id": "bay-leaf",
+   "name": "Bay Leaf",
+   "family": "Spicy Woody",
+   "aliases": []
+  },
+  {
+   "id": "peppercorn",
+   "name": "Peppercorn",
+   "family": "Spicy Woody",
+   "aliases": [
+    "black pepper"
+   ]
+  },
+  {
+   "id": "pine-nut",
+   "name": "Pine Nut",
+   "family": "Sweet Woody",
+   "aliases": []
+  },
+  {
+   "id": "pecan",
+   "name": "Pecan",
+   "family": "Sweet Woody",
+   "aliases": []
+  },
+  {
+   "id": "maple-syrup",
+   "name": "Maple Syrup",
+   "family": "Sweet Woody",
+   "aliases": []
+  },
+  {
+   "id": "fenugreek",
+   "name": "Fenugreek",
+   "family": "Dark Green",
+   "aliases": []
+  },
+  {
+   "id": "green-bean",
+   "name": "Green Bean",
+   "family": "Dark Green",
+   "aliases": [
+    "french bean",
+    "string bean"
+   ]
+  },
+  {
+   "id": "okra",
+   "name": "Okra",
+   "family": "Dark Green",
+   "aliases": []
+  },
+  {
+   "id": "courgette",
+   "name": "Courgette",
+   "family": "Dark Green",
+   "aliases": [
+    "zucchini"
+   ]
+  },
+  {
+   "id": "spinach",
+   "name": "Spinach",
+   "family": "Dark Green",
+   "aliases": []
+  },
+  {
+   "id": "green-tea",
+   "name": "Green Tea",
+   "family": "Dark Green",
+   "aliases": [
+    "matcha"
+   ]
+  },
+  {
+   "id": "seaweed",
+   "name": "Seaweed",
+   "family": "Dark Green",
+   "aliases": []
+  },
+  {
+   "id": "samphire",
+   "name": "Samphire",
+   "family": "Dark Green",
+   "aliases": []
   }
  ],
  "pairings": [
+  [
+   "allspice",
+   "bay-leaf"
+  ],
+  [
+   "allspice",
+   "broad-bean"
+  ],
+  [
+   "allspice",
+   "caraway"
+  ],
+  [
+   "allspice",
+   "cauliflower"
+  ],
+  [
+   "allspice",
+   "chili"
+  ],
+  [
+   "allspice",
+   "chocolate"
+  ],
+  [
+   "allspice",
+   "cinnamon"
+  ],
+  [
+   "allspice",
+   "coconut"
+  ],
+  [
+   "allspice",
+   "elderberry"
+  ],
+  [
+   "allspice",
+   "ginger"
+  ],
+  [
+   "allspice",
+   "lemon"
+  ],
+  [
+   "allspice",
+   "lentil"
+  ],
+  [
+   "allspice",
+   "orange"
+  ],
+  [
+   "allspice",
+   "peppercorn"
+  ],
+  [
+   "allspice",
+   "pistachio"
+  ],
+  [
+   "allspice",
+   "raisin"
+  ],
+  [
+   "allspice",
+   "spinach"
+  ],
+  [
+   "allspice",
+   "tomato"
+  ],
+  [
+   "allspice",
+   "vanilla"
+  ],
+  [
+   "allspice",
+   "wholegrain-rice"
+  ],
   [
    "almond",
    "anise"
@@ -669,6 +1196,10 @@
   ],
   [
    "almond",
+   "barley"
+  ],
+  [
+   "almond",
    "black-currant"
   ],
   [
@@ -681,11 +1212,19 @@
   ],
   [
    "almond",
+   "buckwheat"
+  ],
+  [
+   "almond",
    "butternut-squash"
   ],
   [
    "almond",
    "cardamom"
+  ],
+  [
+   "almond",
+   "cashew"
   ],
   [
    "almond",
@@ -721,6 +1260,18 @@
   ],
   [
    "almond",
+   "cranberry"
+  ],
+  [
+   "almond",
+   "elderberry"
+  ],
+  [
+   "almond",
+   "fenugreek"
+  ],
+  [
+   "almond",
    "fig"
   ],
   [
@@ -737,6 +1288,10 @@
   ],
   [
    "almond",
+   "green-bean"
+  ],
+  [
+   "almond",
    "hard-cheese"
   ],
   [
@@ -745,7 +1300,19 @@
   ],
   [
    "almond",
+   "honey"
+  ],
+  [
+   "almond",
+   "kale"
+  ],
+  [
+   "almond",
    "lamb"
+  ],
+  [
+   "almond",
+   "leek"
   ],
   [
    "almond",
@@ -774,6 +1341,34 @@
   [
    "almond",
    "pear"
+  ],
+  [
+   "almond",
+   "pine-nut"
+  ],
+  [
+   "almond",
+   "pistachio"
+  ],
+  [
+   "almond",
+   "plum"
+  ],
+  [
+   "almond",
+   "poppy-seed"
+  ],
+  [
+   "almond",
+   "prune"
+  ],
+  [
+   "almond",
+   "quince"
+  ],
+  [
+   "almond",
+   "raisin"
   ],
   [
    "almond",
@@ -921,6 +1516,10 @@
   ],
   [
    "anise",
+   "bay-leaf"
+  ],
+  [
+   "anise",
    "beef"
   ],
   [
@@ -929,7 +1528,19 @@
   ],
   [
    "anise",
+   "broad-bean"
+  ],
+  [
+   "anise",
+   "caraway"
+  ],
+  [
+   "anise",
    "carrot"
+  ],
+  [
+   "anise",
+   "cheese"
   ],
   [
    "anise",
@@ -953,6 +1564,10 @@
   ],
   [
    "anise",
+   "coffee"
+  ],
+  [
+   "anise",
    "cucumber"
   ],
   [
@@ -961,11 +1576,23 @@
   ],
   [
    "anise",
+   "elderberry"
+  ],
+  [
+   "anise",
    "fig"
   ],
   [
    "anise",
+   "garlic"
+  ],
+  [
+   "anise",
    "goat-cheese"
+  ],
+  [
+   "anise",
+   "gooseberry"
   ],
   [
    "anise",
@@ -977,11 +1604,23 @@
   ],
   [
    "anise",
+   "honey"
+  ],
+  [
+   "anise",
    "lamb"
   ],
   [
    "anise",
+   "leek"
+  ],
+  [
+   "anise",
    "lemon"
+  ],
+  [
+   "anise",
+   "maple-syrup"
   ],
   [
    "anise",
@@ -994,6 +1633,10 @@
   [
    "anise",
    "mushroom"
+  ],
+  [
+   "anise",
+   "nigella-seed"
   ],
   [
    "anise",
@@ -1017,6 +1660,10 @@
   ],
   [
    "anise",
+   "passionfruit"
+  ],
+  [
+   "anise",
    "pea"
   ],
   [
@@ -1025,11 +1672,27 @@
   ],
   [
    "anise",
+   "peppercorn"
+  ],
+  [
+   "anise",
+   "pine-nut"
+  ],
+  [
+   "anise",
    "pineapple"
   ],
   [
    "anise",
+   "plum"
+  ],
+  [
+   "anise",
    "pork"
+  ],
+  [
+   "anise",
+   "prune"
   ],
   [
    "anise",
@@ -1041,7 +1704,15 @@
   ],
   [
    "anise",
+   "rye"
+  ],
+  [
+   "anise",
    "saffron"
+  ],
+  [
+   "anise",
+   "sesame"
   ],
   [
    "anise",
@@ -1050,6 +1721,10 @@
   [
    "anise",
    "strawberry"
+  ],
+  [
+   "anise",
+   "sweet-potato"
   ],
   [
    "anise",
@@ -1066,6 +1741,10 @@
   [
    "anise",
    "washed-rind-cheese"
+  ],
+  [
+   "anise",
+   "white-bean"
   ],
   [
    "anise",
@@ -1093,11 +1772,19 @@
   ],
   [
    "apple",
+   "buckwheat"
+  ],
+  [
+   "apple",
    "butternut-squash"
   ],
   [
    "apple",
    "cabbage"
+  ],
+  [
+   "apple",
+   "caraway"
   ],
   [
    "apple",
@@ -1121,6 +1808,22 @@
   ],
   [
    "apple",
+   "cranberry"
+  ],
+  [
+   "apple",
+   "elderberry"
+  ],
+  [
+   "apple",
+   "elderflower"
+  ],
+  [
+   "apple",
+   "gooseberry"
+  ],
+  [
+   "apple",
    "hard-cheese"
   ],
   [
@@ -1133,6 +1836,10 @@
   ],
   [
    "apple",
+   "kale"
+  ],
+  [
+   "apple",
    "liver"
   ],
   [
@@ -1141,11 +1848,27 @@
   ],
   [
    "apple",
+   "maple-syrup"
+  ],
+  [
+   "apple",
+   "mustard"
+  ],
+  [
+   "apple",
    "nutmeg"
   ],
   [
    "apple",
+   "oat"
+  ],
+  [
+   "apple",
    "orange"
+  ],
+  [
+   "apple",
+   "passionfruit"
   ],
   [
    "apple",
@@ -1157,7 +1880,27 @@
   ],
   [
    "apple",
+   "pecan"
+  ],
+  [
+   "apple",
+   "peppercorn"
+  ],
+  [
+   "apple",
+   "pine-nut"
+  ],
+  [
+   "apple",
    "pineapple"
+  ],
+  [
+   "apple",
+   "plum"
+  ],
+  [
+   "apple",
+   "pomegranate"
   ],
   [
    "apple",
@@ -1165,7 +1908,23 @@
   ],
   [
    "apple",
+   "prune"
+  ],
+  [
+   "apple",
+   "quince"
+  ],
+  [
+   "apple",
+   "raisin"
+  ],
+  [
+   "apple",
    "rose"
+  ],
+  [
+   "apple",
+   "rye"
   ],
   [
    "apple",
@@ -1181,6 +1940,18 @@
   ],
   [
    "apple",
+   "sorrel"
+  ],
+  [
+   "apple",
+   "sweet-potato"
+  ],
+  [
+   "apple",
+   "tamarind"
+  ],
+  [
+   "apple",
    "vanilla"
   ],
   [
@@ -1190,6 +1961,14 @@
   [
    "apple",
    "washed-rind-cheese"
+  ],
+  [
+   "apple",
+   "white-bean"
+  ],
+  [
+   "apple",
+   "yogurt"
   ],
   [
    "apricot",
@@ -1321,11 +2100,19 @@
   ],
   [
    "avocado",
+   "black-bean"
+  ],
+  [
+   "avocado",
    "blue-cheese"
   ],
   [
    "avocado",
    "chicken"
+  ],
+  [
+   "avocado",
+   "chickpea"
   ],
   [
    "avocado",
@@ -1345,6 +2132,10 @@
   ],
   [
    "avocado",
+   "corn"
+  ],
+  [
+   "avocado",
    "cucumber"
   ],
   [
@@ -1361,7 +2152,23 @@
   ],
   [
    "avocado",
+   "green-tea"
+  ],
+  [
+   "avocado",
    "hazelnut"
+  ],
+  [
+   "avocado",
+   "honey"
+  ],
+  [
+   "avocado",
+   "kale"
+  ],
+  [
+   "avocado",
+   "lettuce"
   ],
   [
    "avocado",
@@ -1385,7 +2192,27 @@
   ],
   [
    "avocado",
+   "papaya"
+  ],
+  [
+   "avocado",
+   "pine-nut"
+  ],
+  [
+   "avocado",
    "pineapple"
+  ],
+  [
+   "avocado",
+   "radish"
+  ],
+  [
+   "avocado",
+   "rye"
+  ],
+  [
+   "avocado",
+   "seaweed"
   ],
   [
    "avocado",
@@ -1402,6 +2229,10 @@
   [
    "avocado",
    "tomato"
+  ],
+  [
+   "avocado",
+   "wholegrain-rice"
   ],
   [
    "bacon",
@@ -1545,6 +2376,10 @@
   ],
   [
    "banana",
+   "barley"
+  ],
+  [
+   "banana",
    "cardamom"
   ],
   [
@@ -1577,6 +2412,10 @@
   ],
   [
    "banana",
+   "date"
+  ],
+  [
+   "banana",
    "egg"
   ],
   [
@@ -1589,7 +2428,27 @@
   ],
   [
    "banana",
+   "honey"
+  ],
+  [
+   "banana",
+   "maple-syrup"
+  ],
+  [
+   "banana",
+   "miso"
+  ],
+  [
+   "banana",
+   "papaya"
+  ],
+  [
+   "banana",
    "parsnip"
+  ],
+  [
+   "banana",
+   "passionfruit"
   ],
   [
    "banana",
@@ -1610,6 +2469,70 @@
   [
    "banana",
    "walnut"
+  ],
+  [
+   "barley",
+   "broad-bean"
+  ],
+  [
+   "barley",
+   "cheese"
+  ],
+  [
+   "barley",
+   "chocolate"
+  ],
+  [
+   "barley",
+   "coffee"
+  ],
+  [
+   "barley",
+   "cranberry"
+  ],
+  [
+   "barley",
+   "cumin"
+  ],
+  [
+   "barley",
+   "dried-pea"
+  ],
+  [
+   "barley",
+   "lemon"
+  ],
+  [
+   "barley",
+   "miso"
+  ],
+  [
+   "barley",
+   "mushroom"
+  ],
+  [
+   "barley",
+   "oat"
+  ],
+  [
+   "barley",
+   "potato"
+  ],
+  [
+   "barley",
+   "raisin"
+  ],
+  [
+   "barley",
+   "seaweed"
+  ],
+  [
+   "barley",
+   "tomato"
+  ],
+  [
+   "barley",
+   "yogurt"
   ],
   [
    "basil",
@@ -1670,6 +2593,62 @@
   [
    "basil",
    "walnut"
+  ],
+  [
+   "bay-leaf",
+   "black-bean"
+  ],
+  [
+   "bay-leaf",
+   "carrot"
+  ],
+  [
+   "bay-leaf",
+   "cashew"
+  ],
+  [
+   "bay-leaf",
+   "cinnamon"
+  ],
+  [
+   "bay-leaf",
+   "garlic"
+  ],
+  [
+   "bay-leaf",
+   "gooseberry"
+  ],
+  [
+   "bay-leaf",
+   "lentil"
+  ],
+  [
+   "bay-leaf",
+   "orange"
+  ],
+  [
+   "bay-leaf",
+   "parsley"
+  ],
+  [
+   "bay-leaf",
+   "peppercorn"
+  ],
+  [
+   "bay-leaf",
+   "plum"
+  ],
+  [
+   "bay-leaf",
+   "potato"
+  ],
+  [
+   "bay-leaf",
+   "prune"
+  ],
+  [
+   "bay-leaf",
+   "wholegrain-rice"
   ],
   [
    "beef",
@@ -1952,6 +2931,74 @@
    "tomato"
   ],
   [
+   "black-bean",
+   "cheese"
+  ],
+  [
+   "black-bean",
+   "chocolate"
+  ],
+  [
+   "black-bean",
+   "coffee"
+  ],
+  [
+   "black-bean",
+   "corn"
+  ],
+  [
+   "black-bean",
+   "cumin"
+  ],
+  [
+   "black-bean",
+   "egg"
+  ],
+  [
+   "black-bean",
+   "garlic"
+  ],
+  [
+   "black-bean",
+   "ginger"
+  ],
+  [
+   "black-bean",
+   "kale"
+  ],
+  [
+   "black-bean",
+   "lime"
+  ],
+  [
+   "black-bean",
+   "orange"
+  ],
+  [
+   "black-bean",
+   "peppercorn"
+  ],
+  [
+   "black-bean",
+   "potato"
+  ],
+  [
+   "black-bean",
+   "sweet-potato"
+  ],
+  [
+   "black-bean",
+   "tomato"
+  ],
+  [
+   "black-bean",
+   "turmeric"
+  ],
+  [
+   "black-bean",
+   "wholegrain-rice"
+  ],
+  [
    "black-currant",
    "chocolate"
   ],
@@ -2128,6 +3175,70 @@
    "vanilla"
   ],
   [
+   "broad-bean",
+   "cheese"
+  ],
+  [
+   "broad-bean",
+   "chickpea"
+  ],
+  [
+   "broad-bean",
+   "chicory"
+  ],
+  [
+   "broad-bean",
+   "chili"
+  ],
+  [
+   "broad-bean",
+   "chive"
+  ],
+  [
+   "broad-bean",
+   "corn"
+  ],
+  [
+   "broad-bean",
+   "cumin"
+  ],
+  [
+   "broad-bean",
+   "egg"
+  ],
+  [
+   "broad-bean",
+   "garlic"
+  ],
+  [
+   "broad-bean",
+   "lettuce"
+  ],
+  [
+   "broad-bean",
+   "mint"
+  ],
+  [
+   "broad-bean",
+   "parsley"
+  ],
+  [
+   "broad-bean",
+   "potato"
+  ],
+  [
+   "broad-bean",
+   "samphire"
+  ],
+  [
+   "broad-bean",
+   "wholegrain-rice"
+  ],
+  [
+   "broad-bean",
+   "yogurt"
+  ],
+  [
    "broccoli",
    "cauliflower"
   ],
@@ -2158,6 +3269,86 @@
   [
    "broccoli",
    "walnut"
+  ],
+  [
+   "buckwheat",
+   "cheese"
+  ],
+  [
+   "buckwheat",
+   "chili"
+  ],
+  [
+   "buckwheat",
+   "corn"
+  ],
+  [
+   "buckwheat",
+   "egg"
+  ],
+  [
+   "buckwheat",
+   "ginger"
+  ],
+  [
+   "buckwheat",
+   "green-tea"
+  ],
+  [
+   "buckwheat",
+   "honey"
+  ],
+  [
+   "buckwheat",
+   "lemon"
+  ],
+  [
+   "buckwheat",
+   "mushroom"
+  ],
+  [
+   "buckwheat",
+   "potato"
+  ],
+  [
+   "buckwheat",
+   "radish"
+  ],
+  [
+   "buckwheat",
+   "raisin"
+  ],
+  [
+   "buckwheat",
+   "samphire"
+  ],
+  [
+   "buckwheat",
+   "seaweed"
+  ],
+  [
+   "buckwheat",
+   "sesame"
+  ],
+  [
+   "buckwheat",
+   "sorrel"
+  ],
+  [
+   "buckwheat",
+   "sweet-potato"
+  ],
+  [
+   "buckwheat",
+   "tofu"
+  ],
+  [
+   "buckwheat",
+   "tomato"
+  ],
+  [
+   "buckwheat",
+   "white-bean"
   ],
   [
    "butternut-squash",
@@ -2328,6 +3519,46 @@
    "white-fish"
   ],
   [
+   "caraway",
+   "cheese"
+  ],
+  [
+   "caraway",
+   "cinnamon"
+  ],
+  [
+   "caraway",
+   "cumin"
+  ],
+  [
+   "caraway",
+   "egg"
+  ],
+  [
+   "caraway",
+   "ginger"
+  ],
+  [
+   "caraway",
+   "orange"
+  ],
+  [
+   "caraway",
+   "poppy-seed"
+  ],
+  [
+   "caraway",
+   "potato"
+  ],
+  [
+   "caraway",
+   "raisin"
+  ],
+  [
+   "caraway",
+   "rye"
+  ],
+  [
    "cardamom",
    "carrot"
   ],
@@ -2397,6 +3628,10 @@
   ],
   [
    "carrot",
+   "courgette"
+  ],
+  [
+   "carrot",
    "cucumber"
   ],
   [
@@ -2406,6 +3641,18 @@
   [
    "carrot",
    "hazelnut"
+  ],
+  [
+   "carrot",
+   "lentil"
+  ],
+  [
+   "carrot",
+   "miso"
+  ],
+  [
+   "carrot",
+   "nigella-seed"
   ],
   [
    "carrot",
@@ -2421,6 +3668,10 @@
   ],
   [
    "carrot",
+   "oregano"
+  ],
+  [
+   "carrot",
    "parsley"
   ],
   [
@@ -2429,11 +3680,107 @@
   ],
   [
    "carrot",
+   "pine-nut"
+  ],
+  [
+   "carrot",
+   "radish"
+  ],
+  [
+   "carrot",
+   "raisin"
+  ],
+  [
+   "carrot",
    "rutabaga"
   ],
   [
    "carrot",
+   "seaweed"
+  ],
+  [
+   "carrot",
+   "tofu"
+  ],
+  [
+   "carrot",
+   "turmeric"
+  ],
+  [
+   "carrot",
+   "turnip"
+  ],
+  [
+   "carrot",
    "walnut"
+  ],
+  [
+   "carrot",
+   "yogurt"
+  ],
+  [
+   "cashew",
+   "chickpea"
+  ],
+  [
+   "cashew",
+   "chili"
+  ],
+  [
+   "cashew",
+   "chive"
+  ],
+  [
+   "cashew",
+   "coconut"
+  ],
+  [
+   "cashew",
+   "courgette"
+  ],
+  [
+   "cashew",
+   "date"
+  ],
+  [
+   "cashew",
+   "fenugreek"
+  ],
+  [
+   "cashew",
+   "garlic"
+  ],
+  [
+   "cashew",
+   "honey"
+  ],
+  [
+   "cashew",
+   "kale"
+  ],
+  [
+   "cashew",
+   "oat"
+  ],
+  [
+   "cashew",
+   "orange"
+  ],
+  [
+   "cashew",
+   "raisin"
+  ],
+  [
+   "cashew",
+   "sesame"
+  ],
+  [
+   "cashew",
+   "vanilla"
+  ],
+  [
+   "cashew",
+   "wholegrain-rice"
   ],
   [
    "cauliflower",
@@ -2453,6 +3800,14 @@
   ],
   [
    "cauliflower",
+   "date"
+  ],
+  [
+   "cauliflower",
+   "fenugreek"
+  ],
+  [
+   "cauliflower",
    "garlic"
   ],
   [
@@ -2461,7 +3816,23 @@
   ],
   [
    "cauliflower",
+   "lentil"
+  ],
+  [
+   "cauliflower",
+   "nigella-seed"
+  ],
+  [
+   "cauliflower",
    "nutmeg"
+  ],
+  [
+   "cauliflower",
+   "peppercorn"
+  ],
+  [
+   "cauliflower",
+   "pomegranate"
   ],
   [
    "cauliflower",
@@ -2469,7 +3840,15 @@
   ],
   [
    "cauliflower",
+   "raisin"
+  ],
+  [
+   "cauliflower",
    "saffron"
+  ],
+  [
+   "cauliflower",
+   "sesame"
   ],
   [
    "cauliflower",
@@ -2478,6 +3857,10 @@
   [
    "cauliflower",
    "truffle"
+  ],
+  [
+   "cauliflower",
+   "turmeric"
   ],
   [
    "cauliflower",
@@ -2586,6 +3969,154 @@
   [
    "celery",
    "white-fish"
+  ],
+  [
+   "cheese",
+   "chicory"
+  ],
+  [
+   "cheese",
+   "chive"
+  ],
+  [
+   "cheese",
+   "corn"
+  ],
+  [
+   "cheese",
+   "courgette"
+  ],
+  [
+   "cheese",
+   "cranberry"
+  ],
+  [
+   "cheese",
+   "date"
+  ],
+  [
+   "cheese",
+   "elderberry"
+  ],
+  [
+   "cheese",
+   "elderflower"
+  ],
+  [
+   "cheese",
+   "fenugreek"
+  ],
+  [
+   "cheese",
+   "green-bean"
+  ],
+  [
+   "cheese",
+   "green-tea"
+  ],
+  [
+   "cheese",
+   "honey"
+  ],
+  [
+   "cheese",
+   "jerusalem-artichoke"
+  ],
+  [
+   "cheese",
+   "kale"
+  ],
+  [
+   "cheese",
+   "leek"
+  ],
+  [
+   "cheese",
+   "lettuce"
+  ],
+  [
+   "cheese",
+   "lychee"
+  ],
+  [
+   "cheese",
+   "mustard"
+  ],
+  [
+   "cheese",
+   "nigella-seed"
+  ],
+  [
+   "cheese",
+   "oat"
+  ],
+  [
+   "cheese",
+   "oregano"
+  ],
+  [
+   "cheese",
+   "papaya"
+  ],
+  [
+   "cheese",
+   "pecan"
+  ],
+  [
+   "cheese",
+   "peppercorn"
+  ],
+  [
+   "cheese",
+   "pine-nut"
+  ],
+  [
+   "cheese",
+   "pistachio"
+  ],
+  [
+   "cheese",
+   "plum"
+  ],
+  [
+   "cheese",
+   "pomegranate"
+  ],
+  [
+   "cheese",
+   "poppy-seed"
+  ],
+  [
+   "cheese",
+   "prune"
+  ],
+  [
+   "cheese",
+   "quince"
+  ],
+  [
+   "cheese",
+   "raisin"
+  ],
+  [
+   "cheese",
+   "rye"
+  ],
+  [
+   "cheese",
+   "sorrel"
+  ],
+  [
+   "cheese",
+   "spinach"
+  ],
+  [
+   "cheese",
+   "tamarind"
+  ],
+  [
+   "cheese",
+   "wholegrain-rice"
   ],
   [
    "cherry",
@@ -2776,6 +4307,130 @@
    "watercress"
   ],
   [
+   "chickpea",
+   "chili"
+  ],
+  [
+   "chickpea",
+   "coconut"
+  ],
+  [
+   "chickpea",
+   "courgette"
+  ],
+  [
+   "chickpea",
+   "cumin"
+  ],
+  [
+   "chickpea",
+   "egg"
+  ],
+  [
+   "chickpea",
+   "fenugreek"
+  ],
+  [
+   "chickpea",
+   "lemon"
+  ],
+  [
+   "chickpea",
+   "lettuce"
+  ],
+  [
+   "chickpea",
+   "okra"
+  ],
+  [
+   "chickpea",
+   "parsley"
+  ],
+  [
+   "chickpea",
+   "peppercorn"
+  ],
+  [
+   "chickpea",
+   "pomegranate"
+  ],
+  [
+   "chickpea",
+   "potato"
+  ],
+  [
+   "chickpea",
+   "prune"
+  ],
+  [
+   "chickpea",
+   "raisin"
+  ],
+  [
+   "chickpea",
+   "sesame"
+  ],
+  [
+   "chickpea",
+   "spinach"
+  ],
+  [
+   "chickpea",
+   "turmeric"
+  ],
+  [
+   "chickpea",
+   "turnip"
+  ],
+  [
+   "chickpea",
+   "wholegrain-rice"
+  ],
+  [
+   "chickpea",
+   "yogurt"
+  ],
+  [
+   "chicory",
+   "coffee"
+  ],
+  [
+   "chicory",
+   "egg"
+  ],
+  [
+   "chicory",
+   "garlic"
+  ],
+  [
+   "chicory",
+   "ginger"
+  ],
+  [
+   "chicory",
+   "jerusalem-artichoke"
+  ],
+  [
+   "chicory",
+   "lentil"
+  ],
+  [
+   "chicory",
+   "mustard"
+  ],
+  [
+   "chicory",
+   "orange"
+  ],
+  [
+   "chicory",
+   "pecan"
+  ],
+  [
+   "chicory",
+   "white-bean"
+  ],
+  [
    "chili",
    "chocolate"
   ],
@@ -2789,11 +4444,23 @@
   ],
   [
    "chili",
+   "corn"
+  ],
+  [
+   "chili",
+   "dried-pea"
+  ],
+  [
+   "chili",
    "egg"
   ],
   [
    "chili",
    "eggplant"
+  ],
+  [
+   "chili",
+   "fenugreek"
   ],
   [
    "chili",
@@ -2809,11 +4476,27 @@
   ],
   [
    "chili",
+   "green-bean"
+  ],
+  [
+   "chili",
    "hard-cheese"
   ],
   [
    "chili",
+   "kale"
+  ],
+  [
+   "chili",
+   "kidney-bean"
+  ],
+  [
+   "chili",
    "lemon"
+  ],
+  [
+   "chili",
+   "lentil"
   ],
   [
    "chili",
@@ -2833,7 +4516,19 @@
   ],
   [
    "chili",
+   "miso"
+  ],
+  [
+   "chili",
+   "mustard"
+  ],
+  [
+   "chili",
    "oily-fish"
+  ],
+  [
+   "chili",
+   "okra"
   ],
   [
    "chili",
@@ -2849,7 +4544,15 @@
   ],
   [
    "chili",
+   "papaya"
+  ],
+  [
+   "chili",
    "peanut"
+  ],
+  [
+   "chili",
+   "peppercorn"
   ],
   [
    "chili",
@@ -2865,7 +4568,23 @@
   ],
   [
    "chili",
+   "radish"
+  ],
+  [
+   "chili",
+   "sesame"
+  ],
+  [
+   "chili",
    "shellfish"
+  ],
+  [
+   "chili",
+   "tamarind"
+  ],
+  [
+   "chili",
+   "tofu"
   ],
   [
    "chili",
@@ -2878,6 +4597,66 @@
   [
    "chili",
    "watermelon"
+  ],
+  [
+   "chili",
+   "yogurt"
+  ],
+  [
+   "chili",
+   "yuzu"
+  ],
+  [
+   "chive",
+   "egg"
+  ],
+  [
+   "chive",
+   "garlic"
+  ],
+  [
+   "chive",
+   "leek"
+  ],
+  [
+   "chive",
+   "lentil"
+  ],
+  [
+   "chive",
+   "lettuce"
+  ],
+  [
+   "chive",
+   "miso"
+  ],
+  [
+   "chive",
+   "mustard"
+  ],
+  [
+   "chive",
+   "parsley"
+  ],
+  [
+   "chive",
+   "potato"
+  ],
+  [
+   "chive",
+   "radish"
+  ],
+  [
+   "chive",
+   "tofu"
+  ],
+  [
+   "chive",
+   "tomato"
+  ],
+  [
+   "chive",
+   "yogurt"
   ],
   [
    "chocolate",
@@ -2893,6 +4672,14 @@
   ],
   [
    "chocolate",
+   "corn"
+  ],
+  [
+   "chocolate",
+   "eggplant"
+  ],
+  [
+   "chocolate",
    "fig"
   ],
   [
@@ -2905,7 +4692,19 @@
   ],
   [
    "chocolate",
+   "green-tea"
+  ],
+  [
+   "chocolate",
    "hazelnut"
+  ],
+  [
+   "chocolate",
+   "honey"
+  ],
+  [
+   "chocolate",
+   "jerusalem-artichoke"
   ],
   [
    "chocolate",
@@ -2921,11 +4720,23 @@
   ],
   [
    "chocolate",
+   "miso"
+  ],
+  [
+   "chocolate",
+   "mustard"
+  ],
+  [
+   "chocolate",
    "nutmeg"
   ],
   [
    "chocolate",
    "orange"
+  ],
+  [
+   "chocolate",
+   "passionfruit"
   ],
   [
    "chocolate",
@@ -2937,7 +4748,27 @@
   ],
   [
    "chocolate",
+   "pecan"
+  ],
+  [
+   "chocolate",
+   "peppercorn"
+  ],
+  [
+   "chocolate",
    "pineapple"
+  ],
+  [
+   "chocolate",
+   "pistachio"
+  ],
+  [
+   "chocolate",
+   "prune"
+  ],
+  [
+   "chocolate",
+   "raisin"
   ],
   [
    "chocolate",
@@ -2950,6 +4781,14 @@
   [
    "chocolate",
    "rosemary"
+  ],
+  [
+   "chocolate",
+   "rye"
+  ],
+  [
+   "chocolate",
+   "sesame"
   ],
   [
    "chocolate",
@@ -3073,6 +4912,26 @@
   ],
   [
    "cinnamon",
+   "corn"
+  ],
+  [
+   "cinnamon",
+   "courgette"
+  ],
+  [
+   "cinnamon",
+   "cranberry"
+  ],
+  [
+   "cinnamon",
+   "date"
+  ],
+  [
+   "cinnamon",
+   "elderberry"
+  ],
+  [
+   "cinnamon",
    "fig"
   ],
   [
@@ -3085,6 +4944,14 @@
   ],
   [
    "cinnamon",
+   "green-bean"
+  ],
+  [
+   "cinnamon",
+   "honey"
+  ],
+  [
+   "cinnamon",
    "lamb"
   ],
   [
@@ -3093,11 +4960,31 @@
   ],
   [
    "cinnamon",
+   "maple-syrup"
+  ],
+  [
+   "cinnamon",
    "mint"
   ],
   [
    "cinnamon",
+   "mustard"
+  ],
+  [
+   "cinnamon",
+   "oat"
+  ],
+  [
+   "cinnamon",
    "orange"
+  ],
+  [
+   "cinnamon",
+   "oregano"
+  ],
+  [
+   "cinnamon",
+   "papaya"
   ],
   [
    "cinnamon",
@@ -3109,11 +4996,47 @@
   ],
   [
    "cinnamon",
+   "pecan"
+  ],
+  [
+   "cinnamon",
+   "peppercorn"
+  ],
+  [
+   "cinnamon",
+   "pine-nut"
+  ],
+  [
+   "cinnamon",
    "pineapple"
   ],
   [
    "cinnamon",
+   "plum"
+  ],
+  [
+   "cinnamon",
+   "poppy-seed"
+  ],
+  [
+   "cinnamon",
    "pork"
+  ],
+  [
+   "cinnamon",
+   "prune"
+  ],
+  [
+   "cinnamon",
+   "quince"
+  ],
+  [
+   "cinnamon",
+   "raisin"
+  ],
+  [
+   "cinnamon",
+   "sesame"
   ],
   [
    "cinnamon",
@@ -3125,11 +5048,19 @@
   ],
   [
    "cinnamon",
+   "sweet-potato"
+  ],
+  [
+   "cinnamon",
    "thyme"
   ],
   [
    "cinnamon",
    "tomato"
+  ],
+  [
+   "cinnamon",
+   "turmeric"
   ],
   [
    "cinnamon",
@@ -3177,7 +5108,19 @@
   ],
   [
    "coconut",
+   "corn"
+  ],
+  [
+   "coconut",
+   "date"
+  ],
+  [
+   "coconut",
    "dill"
+  ],
+  [
+   "coconut",
+   "dried-pea"
   ],
   [
    "coconut",
@@ -3185,7 +5128,23 @@
   ],
   [
    "coconut",
+   "fenugreek"
+  ],
+  [
+   "coconut",
+   "green-tea"
+  ],
+  [
+   "coconut",
+   "kidney-bean"
+  ],
+  [
+   "coconut",
    "lemon"
+  ],
+  [
+   "coconut",
+   "lentil"
   ],
   [
    "coconut",
@@ -3193,7 +5152,31 @@
   ],
   [
    "coconut",
+   "lychee"
+  ],
+  [
+   "coconut",
    "mango"
+  ],
+  [
+   "coconut",
+   "mustard"
+  ],
+  [
+   "coconut",
+   "nigella-seed"
+  ],
+  [
+   "coconut",
+   "oat"
+  ],
+  [
+   "coconut",
+   "papaya"
+  ],
+  [
+   "coconut",
+   "passionfruit"
   ],
   [
    "coconut",
@@ -3201,7 +5184,23 @@
   ],
   [
    "coconut",
+   "pecan"
+  ],
+  [
+   "coconut",
+   "peppercorn"
+  ],
+  [
+   "coconut",
    "pineapple"
+  ],
+  [
+   "coconut",
+   "plum"
+  ],
+  [
+   "coconut",
+   "poppy-seed"
   ],
   [
    "coconut",
@@ -3209,7 +5208,19 @@
   ],
   [
    "coconut",
+   "prune"
+  ],
+  [
+   "coconut",
+   "raisin"
+  ],
+  [
+   "coconut",
    "raspberry"
+  ],
+  [
+   "coconut",
+   "seaweed"
   ],
   [
    "coconut",
@@ -3225,6 +5236,18 @@
   ],
   [
    "coconut",
+   "sweet-potato"
+  ],
+  [
+   "coconut",
+   "tamarind"
+  ],
+  [
+   "coconut",
+   "turmeric"
+  ],
+  [
+   "coconut",
    "vanilla"
   ],
   [
@@ -3234,6 +5257,10 @@
   [
    "coconut",
    "white-fish"
+  ],
+  [
+   "coconut",
+   "wholegrain-rice"
   ],
   [
    "coffee",
@@ -3241,6 +5268,14 @@
   ],
   [
    "coffee",
+   "cranberry"
+  ],
+  [
+   "coffee",
+   "date"
+  ],
+  [
+   "coffee",
    "ginger"
   ],
   [
@@ -3253,11 +5288,31 @@
   ],
   [
    "coffee",
+   "maple-syrup"
+  ],
+  [
+   "coffee",
    "orange"
   ],
   [
    "coffee",
+   "pecan"
+  ],
+  [
+   "coffee",
+   "prune"
+  ],
+  [
+   "coffee",
    "rose"
+  ],
+  [
+   "coffee",
+   "sesame"
+  ],
+  [
+   "coffee",
+   "turmeric"
   ],
   [
    "coffee",
@@ -3270,6 +5325,10 @@
   [
    "coffee",
    "white-chocolate"
+  ],
+  [
+   "coffee",
+   "yogurt"
   ],
   [
    "coriander-seed",
@@ -3298,6 +5357,178 @@
   [
    "coriander-seed",
    "pork"
+  ],
+  [
+   "corn",
+   "cranberry"
+  ],
+  [
+   "corn",
+   "elderflower"
+  ],
+  [
+   "corn",
+   "garlic"
+  ],
+  [
+   "corn",
+   "honey"
+  ],
+  [
+   "corn",
+   "kale"
+  ],
+  [
+   "corn",
+   "kidney-bean"
+  ],
+  [
+   "corn",
+   "leek"
+  ],
+  [
+   "corn",
+   "lemon"
+  ],
+  [
+   "corn",
+   "lettuce"
+  ],
+  [
+   "corn",
+   "lime"
+  ],
+  [
+   "corn",
+   "maple-syrup"
+  ],
+  [
+   "corn",
+   "miso"
+  ],
+  [
+   "corn",
+   "mushroom"
+  ],
+  [
+   "corn",
+   "okra"
+  ],
+  [
+   "corn",
+   "pine-nut"
+  ],
+  [
+   "corn",
+   "plum"
+  ],
+  [
+   "corn",
+   "rye"
+  ],
+  [
+   "corn",
+   "tomato"
+  ],
+  [
+   "corn",
+   "white-bean"
+  ],
+  [
+   "courgette",
+   "egg"
+  ],
+  [
+   "courgette",
+   "eggplant"
+  ],
+  [
+   "courgette",
+   "garlic"
+  ],
+  [
+   "courgette",
+   "lemon"
+  ],
+  [
+   "courgette",
+   "lime"
+  ],
+  [
+   "courgette",
+   "mint"
+  ],
+  [
+   "courgette",
+   "oregano"
+  ],
+  [
+   "courgette",
+   "raisin"
+  ],
+  [
+   "courgette",
+   "sorrel"
+  ],
+  [
+   "courgette",
+   "tomato"
+  ],
+  [
+   "courgette",
+   "yogurt"
+  ],
+  [
+   "cranberry",
+   "ginger"
+  ],
+  [
+   "cranberry",
+   "honey"
+  ],
+  [
+   "cranberry",
+   "lychee"
+  ],
+  [
+   "cranberry",
+   "maple-syrup"
+  ],
+  [
+   "cranberry",
+   "mustard"
+  ],
+  [
+   "cranberry",
+   "oat"
+  ],
+  [
+   "cranberry",
+   "orange"
+  ],
+  [
+   "cranberry",
+   "passionfruit"
+  ],
+  [
+   "cranberry",
+   "pecan"
+  ],
+  [
+   "cranberry",
+   "prune"
+  ],
+  [
+   "cranberry",
+   "quince"
+  ],
+  [
+   "cranberry",
+   "rye"
+  ],
+  [
+   "cranberry",
+   "vanilla"
   ],
   [
    "cucumber",
@@ -3373,11 +5604,23 @@
   ],
   [
    "cumin",
+   "fenugreek"
+  ],
+  [
+   "cumin",
+   "kidney-bean"
+  ],
+  [
+   "cumin",
    "lamb"
   ],
   [
    "cumin",
    "lemon"
+  ],
+  [
+   "cumin",
+   "lentil"
   ],
   [
    "cumin",
@@ -3393,7 +5636,27 @@
   ],
   [
    "cumin",
+   "mustard"
+  ],
+  [
+   "cumin",
+   "nigella-seed"
+  ],
+  [
+   "cumin",
    "oily-fish"
+  ],
+  [
+   "cumin",
+   "okra"
+  ],
+  [
+   "cumin",
+   "oregano"
+  ],
+  [
+   "cumin",
+   "peppercorn"
   ],
   [
    "cumin",
@@ -3409,7 +5672,99 @@
   ],
   [
    "cumin",
+   "tamarind"
+  ],
+  [
+   "cumin",
+   "turnip"
+  ],
+  [
+   "cumin",
    "washed-rind-cheese"
+  ],
+  [
+   "cumin",
+   "yogurt"
+  ],
+  [
+   "date",
+   "egg"
+  ],
+  [
+   "date",
+   "ginger"
+  ],
+  [
+   "date",
+   "honey"
+  ],
+  [
+   "date",
+   "lime"
+  ],
+  [
+   "date",
+   "mint"
+  ],
+  [
+   "date",
+   "nigella-seed"
+  ],
+  [
+   "date",
+   "oat"
+  ],
+  [
+   "date",
+   "orange"
+  ],
+  [
+   "date",
+   "pecan"
+  ],
+  [
+   "date",
+   "pine-nut"
+  ],
+  [
+   "date",
+   "pistachio"
+  ],
+  [
+   "date",
+   "plum"
+  ],
+  [
+   "date",
+   "prune"
+  ],
+  [
+   "date",
+   "sesame"
+  ],
+  [
+   "date",
+   "sweet-potato"
+  ],
+  [
+   "date",
+   "tamarind"
+  ],
+  [
+   "date",
+   "tomato"
+  ],
+  [
+   "date",
+   "turnip"
+  ],
+  [
+   "date",
+   "vanilla"
+  ],
+  [
+   "date",
+   "yogurt"
   ],
   [
    "dill",
@@ -3460,8 +5815,64 @@
    "white-fish"
   ],
   [
+   "dried-pea",
+   "lemon"
+  ],
+  [
+   "dried-pea",
+   "mint"
+  ],
+  [
+   "dried-pea",
+   "miso"
+  ],
+  [
+   "dried-pea",
+   "parsley"
+  ],
+  [
+   "dried-pea",
+   "peppercorn"
+  ],
+  [
+   "dried-pea",
+   "potato"
+  ],
+  [
+   "dried-pea",
+   "rye"
+  ],
+  [
+   "dried-pea",
+   "sorrel"
+  ],
+  [
+   "dried-pea",
+   "tomato"
+  ],
+  [
+   "dried-pea",
+   "turmeric"
+  ],
+  [
+   "dried-pea",
+   "turnip"
+  ],
+  [
    "egg",
    "ginger"
+  ],
+  [
+   "egg",
+   "green-tea"
+  ],
+  [
+   "egg",
+   "honey"
+  ],
+  [
+   "egg",
+   "leek"
   ],
   [
    "egg",
@@ -3469,7 +5880,23 @@
   ],
   [
    "egg",
+   "lettuce"
+  ],
+  [
+   "egg",
+   "maple-syrup"
+  ],
+  [
+   "egg",
+   "miso"
+  ],
+  [
+   "egg",
    "mushroom"
+  ],
+  [
+   "egg",
+   "mustard"
   ],
   [
    "egg",
@@ -3478,6 +5905,10 @@
   [
    "egg",
    "oily-fish"
+  ],
+  [
+   "egg",
+   "okra"
   ],
   [
    "egg",
@@ -3493,7 +5924,19 @@
   ],
   [
    "egg",
+   "passionfruit"
+  ],
+  [
+   "egg",
    "pea"
+  ],
+  [
+   "egg",
+   "peppercorn"
+  ],
+  [
+   "egg",
+   "pine-nut"
   ],
   [
    "egg",
@@ -3509,7 +5952,27 @@
   ],
   [
    "egg",
+   "radish"
+  ],
+  [
+   "egg",
+   "rye"
+  ],
+  [
+   "egg",
    "sage"
+  ],
+  [
+   "egg",
+   "samphire"
+  ],
+  [
+   "egg",
+   "seaweed"
+  ],
+  [
+   "egg",
+   "sesame"
   ],
   [
    "egg",
@@ -3518,6 +5981,22 @@
   [
    "egg",
    "smoked-fish"
+  ],
+  [
+   "egg",
+   "sorrel"
+  ],
+  [
+   "egg",
+   "spinach"
+  ],
+  [
+   "egg",
+   "tamarind"
+  ],
+  [
+   "egg",
+   "tofu"
   ],
   [
    "egg",
@@ -3534,6 +6013,18 @@
   [
    "egg",
    "watercress"
+  ],
+  [
+   "egg",
+   "wholegrain-rice"
+  ],
+  [
+   "egg",
+   "yogurt"
+  ],
+  [
+   "egg",
+   "yuzu"
   ],
   [
    "eggplant",
@@ -3549,11 +6040,31 @@
   ],
   [
    "eggplant",
+   "miso"
+  ],
+  [
+   "eggplant",
    "nutmeg"
   ],
   [
    "eggplant",
+   "okra"
+  ],
+  [
+   "eggplant",
+   "peppercorn"
+  ],
+  [
+   "eggplant",
+   "pomegranate"
+  ],
+  [
+   "eggplant",
    "prosciutto"
+  ],
+  [
+   "eggplant",
+   "sesame"
   ],
   [
    "eggplant",
@@ -3566,6 +6077,118 @@
   [
    "eggplant",
    "walnut"
+  ],
+  [
+   "eggplant",
+   "yogurt"
+  ],
+  [
+   "elderberry",
+   "elderflower"
+  ],
+  [
+   "elderberry",
+   "ginger"
+  ],
+  [
+   "elderberry",
+   "gooseberry"
+  ],
+  [
+   "elderberry",
+   "honey"
+  ],
+  [
+   "elderberry",
+   "lemon"
+  ],
+  [
+   "elderberry",
+   "plum"
+  ],
+  [
+   "elderberry",
+   "raisin"
+  ],
+  [
+   "elderberry",
+   "rye"
+  ],
+  [
+   "elderflower",
+   "gooseberry"
+  ],
+  [
+   "elderflower",
+   "honey"
+  ],
+  [
+   "elderflower",
+   "lemon"
+  ],
+  [
+   "elderflower",
+   "lychee"
+  ],
+  [
+   "elderflower",
+   "mint"
+  ],
+  [
+   "elderflower",
+   "passionfruit"
+  ],
+  [
+   "elderflower",
+   "prune"
+  ],
+  [
+   "elderflower",
+   "vanilla"
+  ],
+  [
+   "fenugreek",
+   "garlic"
+  ],
+  [
+   "fenugreek",
+   "honey"
+  ],
+  [
+   "fenugreek",
+   "lentil"
+  ],
+  [
+   "fenugreek",
+   "maple-syrup"
+  ],
+  [
+   "fenugreek",
+   "nigella-seed"
+  ],
+  [
+   "fenugreek",
+   "potato"
+  ],
+  [
+   "fenugreek",
+   "spinach"
+  ],
+  [
+   "fenugreek",
+   "sweet-potato"
+  ],
+  [
+   "fenugreek",
+   "tomato"
+  ],
+  [
+   "fenugreek",
+   "turmeric"
+  ],
+  [
+   "fenugreek",
+   "yogurt"
   ],
   [
    "fig",
@@ -3621,11 +6244,35 @@
   ],
   [
    "garlic",
+   "green-bean"
+  ],
+  [
+   "garlic",
    "hazelnut"
   ],
   [
    "garlic",
+   "jerusalem-artichoke"
+  ],
+  [
+   "garlic",
+   "kale"
+  ],
+  [
+   "garlic",
+   "kidney-bean"
+  ],
+  [
+   "garlic",
    "lamb"
+  ],
+  [
+   "garlic",
+   "lentil"
+  ],
+  [
+   "garlic",
+   "lettuce"
   ],
   [
    "garlic",
@@ -3637,11 +6284,23 @@
   ],
   [
    "garlic",
+   "miso"
+  ],
+  [
+   "garlic",
    "mushroom"
   ],
   [
    "garlic",
+   "mustard"
+  ],
+  [
+   "garlic",
    "oily-fish"
+  ],
+  [
+   "garlic",
+   "okra"
   ],
   [
    "garlic",
@@ -3653,7 +6312,15 @@
   ],
   [
    "garlic",
+   "oregano"
+  ],
+  [
+   "garlic",
    "parsley"
+  ],
+  [
+   "garlic",
+   "pine-nut"
   ],
   [
    "garlic",
@@ -3665,7 +6332,19 @@
   ],
   [
    "garlic",
+   "quince"
+  ],
+  [
+   "garlic",
    "rosemary"
+  ],
+  [
+   "garlic",
+   "rye"
+  ],
+  [
+   "garlic",
+   "samphire"
   ],
   [
    "garlic",
@@ -3674,6 +6353,10 @@
   [
    "garlic",
    "soft-cheese"
+  ],
+  [
+   "garlic",
+   "spinach"
   ],
   [
    "garlic",
@@ -3697,11 +6380,35 @@
   ],
   [
    "garlic",
+   "white-bean"
+  ],
+  [
+   "garlic",
    "white-fish"
+  ],
+  [
+   "garlic",
+   "yogurt"
+  ],
+  [
+   "ginger",
+   "gooseberry"
+  ],
+  [
+   "ginger",
+   "honey"
+  ],
+  [
+   "ginger",
+   "kale"
   ],
   [
    "ginger",
    "lemon"
+  ],
+  [
+   "ginger",
+   "lentil"
   ],
   [
    "ginger",
@@ -3721,6 +6428,14 @@
   ],
   [
    "ginger",
+   "miso"
+  ],
+  [
+   "ginger",
+   "oat"
+  ],
+  [
+   "ginger",
    "oily-fish"
   ],
   [
@@ -3733,7 +6448,19 @@
   ],
   [
    "ginger",
+   "papaya"
+  ],
+  [
+   "ginger",
+   "peppercorn"
+  ],
+  [
+   "ginger",
    "pork"
+  ],
+  [
+   "ginger",
+   "raisin"
   ],
   [
    "ginger",
@@ -3741,7 +6468,31 @@
   ],
   [
    "ginger",
+   "rye"
+  ],
+  [
+   "ginger",
+   "seaweed"
+  ],
+  [
+   "ginger",
+   "sesame"
+  ],
+  [
+   "ginger",
+   "tamarind"
+  ],
+  [
+   "ginger",
+   "tofu"
+  ],
+  [
+   "ginger",
    "tomato"
+  ],
+  [
+   "ginger",
+   "turmeric"
   ],
   [
    "ginger",
@@ -3750,6 +6501,10 @@
   [
    "ginger",
    "white-fish"
+  ],
+  [
+   "ginger",
+   "yuzu"
   ],
   [
    "globe-artichoke",
@@ -3844,6 +6599,42 @@
    "watermelon"
   ],
   [
+   "gooseberry",
+   "green-tea"
+  ],
+  [
+   "gooseberry",
+   "lemon"
+  ],
+  [
+   "gooseberry",
+   "lychee"
+  ],
+  [
+   "gooseberry",
+   "mint"
+  ],
+  [
+   "gooseberry",
+   "oat"
+  ],
+  [
+   "gooseberry",
+   "pecan"
+  ],
+  [
+   "gooseberry",
+   "sorrel"
+  ],
+  [
+   "gooseberry",
+   "vanilla"
+  ],
+  [
+   "gooseberry",
+   "yogurt"
+  ],
+  [
    "grape",
    "hard-cheese"
   ],
@@ -3912,6 +6703,82 @@
    "watercress"
   ],
   [
+   "green-bean",
+   "miso"
+  ],
+  [
+   "green-bean",
+   "mushroom"
+  ],
+  [
+   "green-bean",
+   "mustard"
+  ],
+  [
+   "green-bean",
+   "parsley"
+  ],
+  [
+   "green-bean",
+   "potato"
+  ],
+  [
+   "green-bean",
+   "sesame"
+  ],
+  [
+   "green-bean",
+   "tomato"
+  ],
+  [
+   "green-bean",
+   "turmeric"
+  ],
+  [
+   "green-bean",
+   "white-bean"
+  ],
+  [
+   "green-tea",
+   "honey"
+  ],
+  [
+   "green-tea",
+   "lime"
+  ],
+  [
+   "green-tea",
+   "mint"
+  ],
+  [
+   "green-tea",
+   "pomegranate"
+  ],
+  [
+   "green-tea",
+   "prune"
+  ],
+  [
+   "green-tea",
+   "sesame"
+  ],
+  [
+   "green-tea",
+   "sweet-potato"
+  ],
+  [
+   "green-tea",
+   "tofu"
+  ],
+  [
+   "green-tea",
+   "vanilla"
+  ],
+  [
+   "green-tea",
+   "wholegrain-rice"
+  ],
+  [
    "hard-cheese",
    "juniper"
   ],
@@ -3996,6 +6863,78 @@
    "white-fish"
   ],
   [
+   "honey",
+   "lemon"
+  ],
+  [
+   "honey",
+   "mint"
+  ],
+  [
+   "honey",
+   "miso"
+  ],
+  [
+   "honey",
+   "mushroom"
+  ],
+  [
+   "honey",
+   "mustard"
+  ],
+  [
+   "honey",
+   "oat"
+  ],
+  [
+   "honey",
+   "orange"
+  ],
+  [
+   "honey",
+   "oregano"
+  ],
+  [
+   "honey",
+   "pistachio"
+  ],
+  [
+   "honey",
+   "poppy-seed"
+  ],
+  [
+   "honey",
+   "quince"
+  ],
+  [
+   "honey",
+   "rye"
+  ],
+  [
+   "honey",
+   "sesame"
+  ],
+  [
+   "honey",
+   "tamarind"
+  ],
+  [
+   "honey",
+   "tomato"
+  ],
+  [
+   "honey",
+   "turnip"
+  ],
+  [
+   "honey",
+   "yogurt"
+  ],
+  [
+   "honey",
+   "yuzu"
+  ],
+  [
    "horseradish",
    "oily-fish"
   ],
@@ -4024,6 +6963,38 @@
    "white-fish"
   ],
   [
+   "jerusalem-artichoke",
+   "leek"
+  ],
+  [
+   "jerusalem-artichoke",
+   "lemon"
+  ],
+  [
+   "jerusalem-artichoke",
+   "miso"
+  ],
+  [
+   "jerusalem-artichoke",
+   "mushroom"
+  ],
+  [
+   "jerusalem-artichoke",
+   "parsley"
+  ],
+  [
+   "jerusalem-artichoke",
+   "pecan"
+  ],
+  [
+   "jerusalem-artichoke",
+   "potato"
+  ],
+  [
+   "jerusalem-artichoke",
+   "sweet-potato"
+  ],
+  [
    "juniper",
    "lemon"
   ],
@@ -4050,6 +7021,86 @@
   [
    "juniper",
    "sage"
+  ],
+  [
+   "kale",
+   "lemon"
+  ],
+  [
+   "kale",
+   "mint"
+  ],
+  [
+   "kale",
+   "oat"
+  ],
+  [
+   "kale",
+   "orange"
+  ],
+  [
+   "kale",
+   "passionfruit"
+  ],
+  [
+   "kale",
+   "pecan"
+  ],
+  [
+   "kale",
+   "pine-nut"
+  ],
+  [
+   "kale",
+   "pistachio"
+  ],
+  [
+   "kale",
+   "plum"
+  ],
+  [
+   "kale",
+   "potato"
+  ],
+  [
+   "kale",
+   "sesame"
+  ],
+  [
+   "kale",
+   "white-bean"
+  ],
+  [
+   "kidney-bean",
+   "lentil"
+  ],
+  [
+   "kidney-bean",
+   "orange"
+  ],
+  [
+   "kidney-bean",
+   "plum"
+  ],
+  [
+   "kidney-bean",
+   "pomegranate"
+  ],
+  [
+   "kidney-bean",
+   "sweet-potato"
+  ],
+  [
+   "kidney-bean",
+   "tomato"
+  ],
+  [
+   "kidney-bean",
+   "white-bean"
+  ],
+  [
+   "kidney-bean",
+   "wholegrain-rice"
   ],
   [
    "lamb",
@@ -4108,12 +7159,60 @@
    "tomato"
   ],
   [
+   "leek",
+   "miso"
+  ],
+  [
+   "leek",
+   "mushroom"
+  ],
+  [
+   "leek",
+   "mustard"
+  ],
+  [
+   "leek",
+   "potato"
+  ],
+  [
+   "leek",
+   "prune"
+  ],
+  [
+   "leek",
+   "sorrel"
+  ],
+  [
+   "leek",
+   "spinach"
+  ],
+  [
+   "leek",
+   "white-bean"
+  ],
+  [
+   "lemon",
+   "lettuce"
+  ],
+  [
    "lemon",
    "lime"
   ],
   [
    "lemon",
+   "lychee"
+  ],
+  [
+   "lemon",
+   "maple-syrup"
+  ],
+  [
+   "lemon",
    "mint"
+  ],
+  [
+   "lemon",
+   "nigella-seed"
   ],
   [
    "lemon",
@@ -4129,7 +7228,15 @@
   ],
   [
    "lemon",
+   "oregano"
+  ],
+  [
+   "lemon",
    "oyster"
+  ],
+  [
+   "lemon",
+   "papaya"
   ],
   [
    "lemon",
@@ -4137,7 +7244,43 @@
   ],
   [
    "lemon",
+   "passionfruit"
+  ],
+  [
+   "lemon",
+   "peppercorn"
+  ],
+  [
+   "lemon",
+   "pine-nut"
+  ],
+  [
+   "lemon",
+   "pistachio"
+  ],
+  [
+   "lemon",
+   "plum"
+  ],
+  [
+   "lemon",
+   "poppy-seed"
+  ],
+  [
+   "lemon",
    "potato"
+  ],
+  [
+   "lemon",
+   "prune"
+  ],
+  [
+   "lemon",
+   "quince"
+  ],
+  [
+   "lemon",
+   "raisin"
   ],
   [
    "lemon",
@@ -4153,11 +7296,31 @@
   ],
   [
    "lemon",
+   "samphire"
+  ],
+  [
+   "lemon",
+   "seaweed"
+  ],
+  [
+   "lemon",
+   "sesame"
+  ],
+  [
+   "lemon",
    "shellfish"
   ],
   [
    "lemon",
    "smoked-fish"
+  ],
+  [
+   "lemon",
+   "sorrel"
+  ],
+  [
+   "lemon",
+   "spinach"
   ],
   [
    "lemon",
@@ -4169,11 +7332,95 @@
   ],
   [
    "lemon",
+   "turmeric"
+  ],
+  [
+   "lemon",
    "white-chocolate"
   ],
   [
    "lemon",
    "white-fish"
+  ],
+  [
+   "lemon",
+   "yuzu"
+  ],
+  [
+   "lentil",
+   "lime"
+  ],
+  [
+   "lentil",
+   "mint"
+  ],
+  [
+   "lentil",
+   "mustard"
+  ],
+  [
+   "lentil",
+   "plum"
+  ],
+  [
+   "lentil",
+   "pomegranate"
+  ],
+  [
+   "lentil",
+   "potato"
+  ],
+  [
+   "lentil",
+   "sorrel"
+  ],
+  [
+   "lentil",
+   "tomato"
+  ],
+  [
+   "lentil",
+   "turmeric"
+  ],
+  [
+   "lentil",
+   "wholegrain-rice"
+  ],
+  [
+   "lentil",
+   "yogurt"
+  ],
+  [
+   "lettuce",
+   "mustard"
+  ],
+  [
+   "lettuce",
+   "poppy-seed"
+  ],
+  [
+   "lettuce",
+   "potato"
+  ],
+  [
+   "lettuce",
+   "radish"
+  ],
+  [
+   "lettuce",
+   "samphire"
+  ],
+  [
+   "lettuce",
+   "sorrel"
+  ],
+  [
+   "lettuce",
+   "tomato"
+  ],
+  [
+   "lettuce",
+   "turnip"
   ],
   [
    "lime",
@@ -4189,7 +7436,19 @@
   ],
   [
    "lime",
+   "okra"
+  ],
+  [
+   "lime",
    "orange"
+  ],
+  [
+   "lime",
+   "papaya"
+  ],
+  [
+   "lime",
+   "passionfruit"
   ],
   [
    "lime",
@@ -4197,7 +7456,23 @@
   ],
   [
    "lime",
+   "peppercorn"
+  ],
+  [
+   "lime",
+   "pomegranate"
+  ],
+  [
+   "lime",
    "shellfish"
+  ],
+  [
+   "lime",
+   "sweet-potato"
+  ],
+  [
+   "lime",
+   "tamarind"
   ],
   [
    "lime",
@@ -4228,6 +7503,26 @@
    "truffle"
   ],
   [
+   "lychee",
+   "orange"
+  ],
+  [
+   "lychee",
+   "plum"
+  ],
+  [
+   "lychee",
+   "seaweed"
+  ],
+  [
+   "lychee",
+   "vanilla"
+  ],
+  [
+   "lychee",
+   "yuzu"
+  ],
+  [
    "mango",
    "mint"
   ],
@@ -4254,6 +7549,54 @@
   [
    "mango",
    "white-fish"
+  ],
+  [
+   "maple-syrup",
+   "mushroom"
+  ],
+  [
+   "maple-syrup",
+   "mustard"
+  ],
+  [
+   "maple-syrup",
+   "oat"
+  ],
+  [
+   "maple-syrup",
+   "pecan"
+  ],
+  [
+   "maple-syrup",
+   "peppercorn"
+  ],
+  [
+   "maple-syrup",
+   "pine-nut"
+  ],
+  [
+   "maple-syrup",
+   "pistachio"
+  ],
+  [
+   "maple-syrup",
+   "plum"
+  ],
+  [
+   "maple-syrup",
+   "sweet-potato"
+  ],
+  [
+   "maple-syrup",
+   "vanilla"
+  ],
+  [
+   "maple-syrup",
+   "wholegrain-rice"
+  ],
+  [
+   "maple-syrup",
+   "yogurt"
   ],
   [
    "melon",
@@ -4297,6 +7640,10 @@
   ],
   [
    "mint",
+   "papaya"
+  ],
+  [
+   "mint",
    "parsley"
   ],
   [
@@ -4306,6 +7653,10 @@
   [
    "mint",
    "peanut"
+  ],
+  [
+   "mint",
+   "pine-nut"
   ],
   [
    "mint",
@@ -4321,7 +7672,71 @@
   ],
   [
    "mint",
+   "tamarind"
+  ],
+  [
+   "mint",
    "watermelon"
+  ],
+  [
+   "mint",
+   "yogurt"
+  ],
+  [
+   "miso",
+   "mustard"
+  ],
+  [
+   "miso",
+   "pecan"
+  ],
+  [
+   "miso",
+   "peppercorn"
+  ],
+  [
+   "miso",
+   "seaweed"
+  ],
+  [
+   "miso",
+   "sesame"
+  ],
+  [
+   "miso",
+   "tofu"
+  ],
+  [
+   "miso",
+   "tomato"
+  ],
+  [
+   "miso",
+   "turmeric"
+  ],
+  [
+   "miso",
+   "vanilla"
+  ],
+  [
+   "miso",
+   "white-bean"
+  ],
+  [
+   "miso",
+   "wholegrain-rice"
+  ],
+  [
+   "miso",
+   "yogurt"
+  ],
+  [
+   "miso",
+   "yuzu"
+  ],
+  [
+   "mushroom",
+   "mustard"
   ],
   [
    "mushroom",
@@ -4333,11 +7748,23 @@
   ],
   [
    "mushroom",
+   "oregano"
+  ],
+  [
+   "mushroom",
    "oyster"
   ],
   [
    "mushroom",
    "parsley"
+  ],
+  [
+   "mushroom",
+   "peppercorn"
+  ],
+  [
+   "mushroom",
+   "pine-nut"
   ],
   [
    "mushroom",
@@ -4349,7 +7776,19 @@
   ],
   [
    "mushroom",
+   "prune"
+  ],
+  [
+   "mushroom",
    "rosemary"
+  ],
+  [
+   "mushroom",
+   "rye"
+  ],
+  [
+   "mushroom",
+   "seaweed"
   ],
   [
    "mushroom",
@@ -4361,7 +7800,15 @@
   ],
   [
    "mushroom",
+   "spinach"
+  ],
+  [
+   "mushroom",
    "thyme"
+  ],
+  [
+   "mushroom",
+   "tofu"
   ],
   [
    "mushroom",
@@ -4377,7 +7824,71 @@
   ],
   [
    "mushroom",
+   "white-bean"
+  ],
+  [
+   "mushroom",
    "white-fish"
+  ],
+  [
+   "mushroom",
+   "wholegrain-rice"
+  ],
+  [
+   "mushroom",
+   "yuzu"
+  ],
+  [
+   "mustard",
+   "okra"
+  ],
+  [
+   "mustard",
+   "papaya"
+  ],
+  [
+   "mustard",
+   "quince"
+  ],
+  [
+   "mustard",
+   "radish"
+  ],
+  [
+   "mustard",
+   "rye"
+  ],
+  [
+   "mustard",
+   "tomato"
+  ],
+  [
+   "mustard",
+   "turmeric"
+  ],
+  [
+   "mustard",
+   "white-bean"
+  ],
+  [
+   "nigella-seed",
+   "peppercorn"
+  ],
+  [
+   "nigella-seed",
+   "potato"
+  ],
+  [
+   "nigella-seed",
+   "rye"
+  ],
+  [
+   "nigella-seed",
+   "sesame"
+  ],
+  [
+   "nigella-seed",
+   "tomato"
   ],
   [
    "nutmeg",
@@ -4420,6 +7931,30 @@
    "walnut"
   ],
   [
+   "oat",
+   "pecan"
+  ],
+  [
+   "oat",
+   "plum"
+  ],
+  [
+   "oat",
+   "prune"
+  ],
+  [
+   "oat",
+   "seaweed"
+  ],
+  [
+   "oat",
+   "vanilla"
+  ],
+  [
+   "oat",
+   "yogurt"
+  ],
+  [
    "oily-fish",
    "onion"
   ],
@@ -4458,6 +7993,18 @@
   [
    "oily-fish",
    "watercress"
+  ],
+  [
+   "okra",
+   "tamarind"
+  ],
+  [
+   "okra",
+   "tomato"
+  ],
+  [
+   "okra",
+   "white-bean"
   ],
   [
    "olive",
@@ -4537,11 +8084,51 @@
   ],
   [
    "orange",
+   "oregano"
+  ],
+  [
+   "orange",
+   "papaya"
+  ],
+  [
+   "orange",
+   "passionfruit"
+  ],
+  [
+   "orange",
    "peach"
   ],
   [
    "orange",
+   "peppercorn"
+  ],
+  [
+   "orange",
    "pineapple"
+  ],
+  [
+   "orange",
+   "pistachio"
+  ],
+  [
+   "orange",
+   "plum"
+  ],
+  [
+   "orange",
+   "pomegranate"
+  ],
+  [
+   "orange",
+   "poppy-seed"
+  ],
+  [
+   "orange",
+   "prune"
+  ],
+  [
+   "orange",
+   "raisin"
   ],
   [
    "orange",
@@ -4557,7 +8144,15 @@
   ],
   [
    "orange",
+   "rye"
+  ],
+  [
+   "orange",
    "saffron"
+  ],
+  [
+   "orange",
+   "seaweed"
   ],
   [
    "orange",
@@ -4566,6 +8161,10 @@
   [
    "orange",
    "thyme"
+  ],
+  [
+   "orange",
+   "turnip"
   ],
   [
    "orange",
@@ -4581,7 +8180,31 @@
   ],
   [
    "orange",
+   "white-bean"
+  ],
+  [
+   "orange",
    "white-fish"
+  ],
+  [
+   "orange",
+   "yuzu"
+  ],
+  [
+   "oregano",
+   "potato"
+  ],
+  [
+   "oregano",
+   "sesame"
+  ],
+  [
+   "oregano",
+   "sweet-potato"
+  ],
+  [
+   "oregano",
+   "tomato"
   ],
   [
    "oyster",
@@ -4596,8 +8219,28 @@
    "watermelon"
   ],
   [
+   "papaya",
+   "passionfruit"
+  ],
+  [
+   "papaya",
+   "tamarind"
+  ],
+  [
+   "papaya",
+   "vanilla"
+  ],
+  [
+   "parsley",
+   "pomegranate"
+  ],
+  [
    "parsley",
    "potato"
+  ],
+  [
+   "parsley",
+   "radish"
   ],
   [
    "parsley",
@@ -4609,11 +8252,19 @@
   ],
   [
    "parsley",
+   "sorrel"
+  ],
+  [
+   "parsley",
    "walnut"
   ],
   [
    "parsley",
    "white-fish"
+  ],
+  [
+   "parsley",
+   "wholegrain-rice"
   ],
   [
    "parsnip",
@@ -4642,6 +8293,14 @@
   [
    "parsnip",
    "white-fish"
+  ],
+  [
+   "passionfruit",
+   "tomato"
+  ],
+  [
+   "passionfruit",
+   "vanilla"
   ],
   [
    "pea",
@@ -4722,6 +8381,50 @@
   [
    "pear",
    "washed-rind-cheese"
+  ],
+  [
+   "pecan",
+   "prune"
+  ],
+  [
+   "pecan",
+   "raisin"
+  ],
+  [
+   "pecan",
+   "sweet-potato"
+  ],
+  [
+   "pecan",
+   "vanilla"
+  ],
+  [
+   "peppercorn",
+   "pistachio"
+  ],
+  [
+   "peppercorn",
+   "potato"
+  ],
+  [
+   "peppercorn",
+   "tomato"
+  ],
+  [
+   "peppercorn",
+   "turmeric"
+  ],
+  [
+   "peppercorn",
+   "vanilla"
+  ],
+  [
+   "pine-nut",
+   "raisin"
+  ],
+  [
+   "pine-nut",
+   "spinach"
   ],
   [
    "pineapple",
@@ -4756,6 +8459,82 @@
    "white-chocolate"
   ],
   [
+   "pistachio",
+   "plum"
+  ],
+  [
+   "pistachio",
+   "pomegranate"
+  ],
+  [
+   "pistachio",
+   "sesame"
+  ],
+  [
+   "pistachio",
+   "vanilla"
+  ],
+  [
+   "pistachio",
+   "yogurt"
+  ],
+  [
+   "plum",
+   "poppy-seed"
+  ],
+  [
+   "plum",
+   "potato"
+  ],
+  [
+   "plum",
+   "prune"
+  ],
+  [
+   "plum",
+   "raisin"
+  ],
+  [
+   "plum",
+   "rye"
+  ],
+  [
+   "plum",
+   "seaweed"
+  ],
+  [
+   "plum",
+   "vanilla"
+  ],
+  [
+   "pomegranate",
+   "potato"
+  ],
+  [
+   "pomegranate",
+   "sesame"
+  ],
+  [
+   "pomegranate",
+   "tomato"
+  ],
+  [
+   "pomegranate",
+   "vanilla"
+  ],
+  [
+   "poppy-seed",
+   "potato"
+  ],
+  [
+   "poppy-seed",
+   "sesame"
+  ],
+  [
+   "poppy-seed",
+   "vanilla"
+  ],
+  [
    "pork",
    "potato"
   ],
@@ -4809,7 +8588,19 @@
   ],
   [
    "potato",
+   "rye"
+  ],
+  [
+   "potato",
    "saffron"
+  ],
+  [
+   "potato",
+   "samphire"
+  ],
+  [
+   "potato",
+   "seaweed"
   ],
   [
    "potato",
@@ -4821,11 +8612,23 @@
   ],
   [
    "potato",
+   "sorrel"
+  ],
+  [
+   "potato",
+   "spinach"
+  ],
+  [
+   "potato",
    "tomato"
   ],
   [
    "potato",
    "truffle"
+  ],
+  [
+   "potato",
+   "turnip"
   ],
   [
    "potato",
@@ -4850,6 +8653,66 @@
   [
    "prosciutto",
    "white-fish"
+  ],
+  [
+   "prune",
+   "quince"
+  ],
+  [
+   "prune",
+   "vanilla"
+  ],
+  [
+   "prune",
+   "yogurt"
+  ],
+  [
+   "quince",
+   "raisin"
+  ],
+  [
+   "quince",
+   "sweet-potato"
+  ],
+  [
+   "quince",
+   "vanilla"
+  ],
+  [
+   "quince",
+   "yogurt"
+  ],
+  [
+   "radish",
+   "rye"
+  ],
+  [
+   "radish",
+   "seaweed"
+  ],
+  [
+   "radish",
+   "tofu"
+  ],
+  [
+   "raisin",
+   "rye"
+  ],
+  [
+   "raisin",
+   "spinach"
+  ],
+  [
+   "raisin",
+   "vanilla"
+  ],
+  [
+   "raisin",
+   "white-bean"
+  ],
+  [
+   "raisin",
+   "wholegrain-rice"
   ],
   [
    "raspberry",
@@ -4888,6 +8751,10 @@
    "watermelon"
   ],
   [
+   "rye",
+   "seaweed"
+  ],
+  [
    "saffron",
    "shellfish"
   ],
@@ -4902,6 +8769,54 @@
   [
    "sage",
    "tomato"
+  ],
+  [
+   "samphire",
+   "seaweed"
+  ],
+  [
+   "samphire",
+   "tomato"
+  ],
+  [
+   "seaweed",
+   "sesame"
+  ],
+  [
+   "seaweed",
+   "tofu"
+  ],
+  [
+   "seaweed",
+   "wholegrain-rice"
+  ],
+  [
+   "sesame",
+   "spinach"
+  ],
+  [
+   "sesame",
+   "sweet-potato"
+  ],
+  [
+   "sesame",
+   "tofu"
+  ],
+  [
+   "sesame",
+   "vanilla"
+  ],
+  [
+   "sesame",
+   "wholegrain-rice"
+  ],
+  [
+   "sesame",
+   "yogurt"
+  ],
+  [
+   "sesame",
+   "yuzu"
   ],
   [
    "shellfish",
@@ -4960,6 +8875,42 @@
    "walnut"
   ],
   [
+   "sorrel",
+   "spinach"
+  ],
+  [
+   "sorrel",
+   "white-bean"
+  ],
+  [
+   "sorrel",
+   "wholegrain-rice"
+  ],
+  [
+   "sorrel",
+   "yogurt"
+  ],
+  [
+   "spinach",
+   "tofu"
+  ],
+  [
+   "spinach",
+   "vanilla"
+  ],
+  [
+   "spinach",
+   "white-bean"
+  ],
+  [
+   "spinach",
+   "wholegrain-rice"
+  ],
+  [
+   "spinach",
+   "yogurt"
+  ],
+  [
    "strawberry",
    "tomato"
   ],
@@ -4972,12 +8923,32 @@
    "white-chocolate"
   ],
   [
+   "sweet-potato",
+   "tamarind"
+  ],
+  [
+   "sweet-potato",
+   "vanilla"
+  ],
+  [
+   "tamarind",
+   "tomato"
+  ],
+  [
    "thyme",
    "tomato"
   ],
   [
    "thyme",
    "white-fish"
+  ],
+  [
+   "tofu",
+   "tomato"
+  ],
+  [
+   "tofu",
+   "turmeric"
   ],
   [
    "tomato",
@@ -4989,11 +8960,35 @@
   ],
   [
    "tomato",
+   "white-bean"
+  ],
+  [
+   "tomato",
    "white-fish"
+  ],
+  [
+   "turmeric",
+   "vanilla"
+  ],
+  [
+   "turmeric",
+   "wholegrain-rice"
+  ],
+  [
+   "turnip",
+   "white-bean"
   ],
   [
    "vanilla",
    "walnut"
+  ],
+  [
+   "vanilla",
+   "wholegrain-rice"
+  ],
+  [
+   "vanilla",
+   "yogurt"
   ],
   [
    "walnut",

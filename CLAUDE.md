@@ -13,12 +13,13 @@ add from what's in the cupboard. See README.md for what's on the page and how it
 
 ## Copyright
 
-The pairings come from _The Flavour Thesaurus_ by Niki Segnit.
+The pairings come from _The Flavour Thesaurus_ and _The Flavour Thesaurus: More Flavours_ by Niki Segnit.
 
 - Keep only flavour names, families, aliases and which pairs go together.
-- Never commit the PDF, its extracted text (`book.txt`) or any of the book's prose. `.gitignore` already
-  covers `*.pdf` and `book.txt`.
-- Don't send the PDF or its text to a model. Parse it locally with `scripts/extract_pairings.py`.
+- Never commit the PDFs, their extracted text (`book.txt`, `more.txt`) or any of the books' prose.
+  `.gitignore` covers `*.pdf`, `book.txt` and `more.txt`.
+- Don't send the PDFs or their text to a model. Parse them locally with `scripts/extract_pairings.py`,
+  and print only names (headings, "X & Y" entries), never surrounding text.
 - The plate and the food drawings are original. Don't copy the book's flavour wheel or illustrations.
 
 ## Data
@@ -72,4 +73,7 @@ The style follows Minicharts by April Zhu (MIT): use it as a steer, not a templa
 
 - On a phone, the plate's flavour names are too small to read.
 - On touch screens, tapping a flavour on the plate navigates straight away, so the note only flashes.
-- The client bundle includes `pairings.json` (about 22 KB), because the note line uses `pairsWith`.
+- The client bundle includes `pairings.json` (about 56 KB minified, before compression), because the
+  note line uses `pairsWith`.
+- With 165 flavours, about half the families are too narrow on the plate's rim for their name; those bands
+  show only their colour, and name the family on hover.

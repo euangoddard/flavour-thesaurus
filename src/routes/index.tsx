@@ -243,10 +243,12 @@ export default component$(() => {
       </div>
 
       <footer>
-        Pairings from <cite>The Flavour Thesaurus</cite> by Niki Segnit (2010):
-        99 flavours in 16 families. Only which flavours pair is used here; read
-        the book for why. <Link href="/pantry">See all 99 drawn</Link>. The look
-        is inspired by Minicharts by April Zhu.
+        Pairings from <cite>The Flavour Thesaurus</cite> (2010) and{" "}
+        <cite>The Flavour Thesaurus: More Flavours</cite> (2023) by Niki Segnit:{" "}
+        {FLAVOURS.length} flavours in {FAMILIES.length} families. Only which
+        flavours pair is used here; read the books for why.{" "}
+        <Link href="/pantry">See all {FLAVOURS.length} drawn</Link>. The look is
+        inspired by Minicharts by April Zhu.
       </footer>
     </div>
   );

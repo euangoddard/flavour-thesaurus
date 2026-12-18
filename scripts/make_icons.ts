@@ -1,8 +1,8 @@
 /**
  * Draws the favicon, the app icons and the share (Open Graph) image into public/.
  *
- * The favicon is the plate's rim: the 16 families, each as wide as its share of the
- * 99 flavours, round a red-ringed dot. The share image is the plate with lamb and
+ * The favicon is the plate's rim: the families, each as wide as its share of the
+ * flavours, round a red-ringed dot. The share image is the plate with lamb and
  * mint in the cupboard, beside the title.
  *
  *   node scripts/make_icons.ts
@@ -155,7 +155,7 @@ const share =
   <text x="96" y="388">Tell it what's in the cupboard.</text>
   <text x="96" y="432">It'll tell you what to add.</text>
 </g>
-<text x="96" y="526" font-family="DM Sans" font-size="21" fill="${SOFT}">99 flavours · 16 families · ${data.pairings.length.toLocaleString("en-GB")} pairings</text>
+<text x="96" y="526" font-family="DM Sans" font-size="21" fill="${SOFT}">${data.flavours.length} flavours · ${data.families.length} families · ${data.pairings.length.toLocaleString("en-GB")} pairings</text>
 <g transform="translate(626 51) scale(.69)">${plate(["lamb", "mint"])}</g>
 </svg>
 `;

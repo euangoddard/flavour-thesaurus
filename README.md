@@ -3,9 +3,11 @@
 A Qwik v2 app that suggests flavours to add, from what's already in the cupboard:
 <https://what-goes-with-what.euans.space>.
 
-Pairings come from _The Flavour Thesaurus_ by Niki Segnit (2010): 99 flavours in 16 families and
-1,089 pairings. Only the flavour names, their families and which ones pair are kept. The book's
-prose is not, and neither the PDF nor its extracted text belong in this repository.
+Pairings come from two books by Niki Segnit: _The Flavour Thesaurus_ (2010; 99 flavours in 16 families)
+and _The Flavour Thesaurus: More Flavours_ (2023; 92 flavours in 19 families). 26 flavours are in both,
+so there are 165 flavours in 33 families, with 1,976 pairings. Only the flavour names, their families and
+which ones pair are kept. The books' prose is not, and neither the PDFs nor their extracted text belong in
+this repository.
 
 The look is inspired by [Minicharts](https://april-zhu.com/minicharts) by April Zhu (MIT): a desk,
 paper sheets with a fine ink edge, serif names, handwritten notes and one red pen.
@@ -13,12 +15,13 @@ paper sheets with a fine ink edge, serif names, handwritten notes and one red pe
 ## What's on the page
 
 - **The cupboard**: what you have, drawn on a shelf. Add by name (aliases such as "eggplant" work) or browse.
-- **The plate**: the 99 flavours round a plate whose rim is painted in the 16 families, each flavour taking
-  an equal slice. Strings join each cupboard flavour to what it goes with; a dot's area is how many cupboard
+- **The plate**: every flavour round a plate whose rim is painted in the families, each flavour taking
+  an equal slice. The first book's families come first, then the second's. A family's name is written on
+  its arc only where it fits at a readable size; the band names it when hovered. Strings join each cupboard flavour to what it goes with; a dot's area is how many cupboard
   flavours it goes with, and the red pen rings those that go with all of them. Touch anything to light up its
   strings and read about it in the note line.
 - **What to add**: the same suggestions as tags, those that go with everything first.
-- **`/pantry`**: all 99 flavours, drawn, by family.
+- **`/pantry`**: every flavour, drawn, by family.
 
 The drawings (`src/lib/foods.ts`) and the plate are original, made for this app.
 
@@ -40,7 +43,7 @@ Latin and Latin Extended subsets only.
   Don't edit it by hand: change the script and rebuild it.
 - `src/lib/pairings.ts`: builds a map from each flavour to the flavours it pairs with, looks up names and
   aliases, and ranks suggestions (most cupboard matches first, ties in book order).
-- `src/lib/families.ts`: the wash colour of each of the 16 families.
+- `src/lib/families.ts`: the wash colour of each of the 33 families.
 - `src/lib/foods.ts`: a small drawing of each flavour, as an SVG string in a 40×40 box, drawn by
   `src/components/food.tsx`.
 - `src/lib/links.ts`: the URL for a cupboard, and helpers for the wording of the note line.
@@ -82,16 +85,26 @@ npm run deploy       # wrangler deploy: needs `npx wrangler login` first
 
 ## Rebuild the data
 
-This needs `pdftotext` (from poppler: `brew install poppler`) and a copy of the US edition of the book.
+This needs `pdftotext` (from poppler: `brew install poppler`), the US edition of the first book and the
+UK edition of the second.
 
 ```sh
 pdftotext -layout "The Flavour Thesaurus - Niki Segnit.pdf" /tmp/book.txt
-python3 -I scripts/extract_pairings.py /tmp/book.txt src/data/pairings.json
+pdftotext -layout "More flavours.pdf" /tmp/more.txt
+python3 -I scripts/extract_pairings.py /tmp/book.txt /tmp/more.txt src/data/pairings.json
 ```
 
-The script stops if the book's family lists or section order don't match what it expects. It keeps an
-"X & Y" line only when X is the current section's flavour or the next one, which throws out wrapped prose,
-and it merges a few aliases (fennel and tarragon into Anise, for example) and fixes one typo in the book.
+The script stops if a book's sections don't run in the order it expects, or if their families don't match:
+the first book's against the list of flavours that opens each family, the second's against the pages in
+its contents (its family headings are pictures, not text). It keeps an "X & Y" line only when X is the
+current section's flavour or the next one, which throws out wrapped prose. It merges a few aliases (fennel
+and tarragon into Aniseed, for example) and fixes one typo in the first book.
+
+A flavour in both books keeps its first-book id and family and gains the second book's pairings. Most
+share a name; `SAME` in the script lists the three that don't (aubergine, chilli and fennel). The second
+book's general "Cheese" is a flavour of its own, beside the first book's five cheeses. The second book's
+other flavours keep its families, which follow the first book's round the plate; "Floral Fruity" and
+"Creamy Fruity" are in both books and are one family each.
 
 ## Rebuild the icons
 

@@ -5,13 +5,13 @@ import { wash } from "~/lib/families";
 import { FAMILIES, FLAVOURS } from "~/lib/pairings";
 import { shareMeta, SITE } from "~/lib/share";
 
-/** All 99 flavours, drawn, by family. */
+/** Every flavour, drawn, by family. */
 export default component$(() => (
   <div class="page">
     <header class="top">
       <h1>The pantry</h1>
       <p class="hand red">
-        All 99 flavours, drawn. Pick one to see what goes with it.
+        All {FLAVOURS.length} flavours, drawn. Pick one to see what goes with it.
       </p>
     </header>
     <div class="pantry">
@@ -47,6 +47,6 @@ export const head: DocumentHead = ({ url }) => ({
   meta: shareMeta(
     url,
     `The pantry · ${SITE}`,
-    "All 99 flavours, drawn, by family.",
+    `All ${FLAVOURS.length} flavours, drawn, by family.`,
   ),
 });
